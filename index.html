@@ -493,23 +493,25 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 /* An episode belongs to the published rank, so past reveals can be replayed. */
 .skit{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:23px;margin:0 0 19px;padding:11px 27px 11px 13px;border:1px solid #ead6b4;border-radius:9px;color:#382c24;background:linear-gradient(106deg,#ffedc6,#fff9ef 38%,#fffcf5 81%,#fff3d8)}
 .skitTitle{display:flex;align-items:center;gap:10px;line-height:1.4}
-.skitTitle svg{display:block;width:78px;height:74px}
+.skitPortrait{display:block;flex:none;cursor:zoom-in;border-radius:14px}
+.skitPortrait img{display:block;width:86px;height:auto;aspect-ratio:1}
+.skitPortrait:hover img,.skitPortrait:focus-visible img{filter:drop-shadow(0 2px 3px #76539538)}
 .skitTitle h4{font-size:19px;letter-spacing:.03em;color:#3f2b19;font-weight:800}
 .skitTitle small{display:block;color:#805024;font-size:13px;margin-top:3px;font-weight:600}
 .skitLines{border-left:1px dashed #cdad7a;padding-left:22px;display:grid;gap:7px;line-height:1.55}
 .skitLines p{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:11px;align-items:baseline;font-size:15px;color:#55483a;overflow-wrap:anywhere}
 .skitLines span{text-wrap:balance}
 .skitLines p:last-child{font-size:17px;color:#30281e;font-weight:700}
-.skitLines b{font-size:13px;line-height:1.7;letter-spacing:.08em;border-radius:4px;padding:0 7px;color:#085d4c;background:#d0f0e5}
+.skitLines b{font-size:13px;line-height:1.7;letter-spacing:.08em;border-radius:4px;padding:0 7px;color:#543878;background:#ebdff9}
 .skitLines p:last-child b{background:#ffe1ab;color:#824006}
 .skitSeal{display:inline-block;justify-self:end;align-self:center;transform:rotate(-8deg);border:2px solid;border-radius:6px;outline:1px solid;outline-offset:-5px;font-size:18px;font-weight:900;letter-spacing:.08em;line-height:1.45;padding:6px 12px;color:#b34b28;white-space:nowrap}
 .skit[data-outcome=exact] .skitSeal{color:#00735d}
 .skit[data-outcome=near] .skitSeal{color:#366b8b}
-@media(max-width:975px){.skit{gap:15px;padding-right:18px}.skitTitle svg{width:60px;height:60px}.skitTitle{gap:6px}.skitLines{padding-left:15px}.skitLines p{font-size:14px}.skitLines p:last-child{font-size:15px}.skitSeal{font-size:15px}}
+@media(max-width:975px){.skit{gap:15px;padding-right:18px}.skitPortrait img{width:70px}.skitTitle{gap:6px}.skitLines{padding-left:15px}.skitLines p{font-size:14px}.skitLines p:last-child{font-size:15px}.skitSeal{font-size:15px}}
 @media(max-width:760px){
  .skit{grid-template-columns:minmax(0,1fr) auto;gap:9px 5px;padding:9px 13px 13px;margin-bottom:14px}
  .skitTitle h4{font-size:16px}.skitTitle small{font-size:12px;margin-top:1px}
- .skitTitle svg{width:55px;height:52px;margin-left:-4px}
+ .skitPortrait img{width:64px;margin-left:-4px}
  .skitSeal{grid-column:2;grid-row:1;padding:5px 10px;font-size:14px}
  .skitLines{grid-column:1/-1;border:0;border-top:1px dashed #d9bd92;padding:10px 0 0;gap:6px}
  .skitLines p{font-size:13px;gap:7px}.skitLines p:last-child{font-size:14px}
@@ -519,33 +521,6 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 </style>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
- <symbol id="beanDragon" viewBox="0 0 96 90">
-  <path fill="#f6bc52" d="M5 20l2 5 5 2-5 2-2 5-2-5-3-2 3-2zm79-7 3 7 7 3-7 3-3 7-3-7-6-3 6-3zM83 68l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
-  <ellipse cx="47" cy="82" rx="26" ry="3.5" fill="#e7c98e"/>
-  <g stroke="#173c42" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
-   <path d="M17 44C12 0 74-5 78 39" fill="none" stroke-width="8"/>
-   <path d="M17 40C16 5 65 0 75 32" fill="none" stroke="#67aaac" stroke-width="2.2"/>
-   <rect x="70" y="36" width="13" height="23" rx="6" fill="#284951"/>
-   <path fill="#7ee3c1" d="M36 63Q26 68 25 81H66Q68 71 58 66"/>
-   <path fill="#fdf2cf" d="M39 81Q40 70 52 70T63 81Z"/>
-   <path fill="#d7bcfa" d="M54 26Q64 18 64 7Q75 17 66 31M27 31Q13 23 22 8Q25 19 39 23"/>
-   <path fill="#79e1b4" d="M22 34Q29 23 41 23L37 16Q45 15 51 22Q70 20 75 37Q77 42 76 48Q85 50 82 59Q79 71 53 71Q25 72 19 53L4 38Q12 34 22 39Z"/>
-   <path fill="#fff6d9" stroke="none" d="M33 58Q39 47 58 51Q72 53 76 49Q85 53 79 61Q74 69 53 69Q37 69 33 58Z"/>
-   <g fill="#12363e" stroke="none"><ellipse cx="45" cy="43" rx="3.6" ry="5.9"/><ellipse cx="68" cy="41" rx="3.2" ry="5.4"/>
-    <circle cx="46" cy="41" r="1.25" fill="white"/><circle cx="69" cy="39" r="1.15" fill="white"/>
-    <circle cx="62" cy="52" r="1.2"/><circle cx="69" cy="51" r="1.2"/>
-    <ellipse cx="40" cy="53" rx="5" ry="2.6" fill="#f4a185"/><ellipse cx="74" cy="47" rx="3" ry="1.9" fill="#f4a185"/>
-   </g>
-   <path d="M53 57Q59 61 68 56Q65 67 57 63Z" fill="#fd937d" stroke-width="2"/>
-   <rect x="14" y="35" width="17" height="26" rx="7" fill="#375b62"/>
-   <rect x="13" y="40" width="9" height="16" rx="4" fill="#f6c66f"/>
-   <path d="M22 57Q23 68 43 65" fill="none" stroke-width="3"/>
-   <rect x="39" y="62" width="10" height="6" rx="3" fill="#315961"/>
-   <path d="M28 81Q28 74 34 74T41 81ZM58 81Q58 74 64 74T70 81Z" fill="#91e7c1"/>
-  </g>
- </symbol>
-</svg>
 <header>
  <div class="shell">
   <div class="ribbon"><span><em>CS2</em> &nbsp; 赛季观察 &nbsp; / &nbsp; 2026</span><span>12 月 23 日 &nbsp; 预测封榜</span></div>
@@ -1158,7 +1133,7 @@ $('printall').onclick=()=>{buildPrint();window.print()}
       else line='豆龙，把计分板关一下。爸妈要聊聊评选标准了。';
     }
     return '<aside class="skit" data-outcome="'+outcome+'" aria-label="嘴硬小剧场">'+
-      '<div class="skitTitle"><svg viewBox="0 0 96 90" aria-hidden="true"><use href="#beanDragon"/></svg>'+
+      '<div class="skitTitle"><a class="skitPortrait" href="assets/doulong.webp" target="_blank" rel="noopener noreferrer" title="查看豆龙大图" aria-label="查看豆龙大图（新窗口）"><img src="assets/doulong.webp" width="1254" height="1254" alt="戴着紫色电竞耳麦的小白龙豆龙"></a>'+
       '<div><h4>嘴硬小剧场</h4><small>第 '+tagRank(21-r.rank)+' 集 · '+title+'</small></div></div>'+
       '<div class="skitLines"><p><b>豆龙</b><span>'+clean(report)+'</span></p><p><b>爸妈</b><span>'+clean(line)+'</span></p></div>'+
       '<span class="skitSeal" aria-hidden="true">'+verdict+'</span></aside>';

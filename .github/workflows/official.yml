@@ -1,0 +1,62 @@
+name: HLTV 2026 official countdown
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/official.yml'
+      - 'scripts/sync_official.py'
+      - 'scripts/test_sync_official.py'
+  schedule:
+    # UTC. The regular reveal is at 16:00. Allow retries and the late awards ceremony.
+    - cron: '14,47 16 23-31 12 *'
+    - cron: '14,47 16 1-9 1 *'
+    - cron: '18 18,20,21,22,23 9 1 *'
+    - cron: '22 1,6 10 1 *'
+
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: hltv-2026-official
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Reicardo/Astra-hltv-top20-2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the 2026 reveal window
+        id: window
+        run: |
+          day=$(date -u +%Y%m%d)
+          if [[ "$GITHUB_EVENT_NAME" != "schedule" || ( "$day" -ge 20261223 && "$day" -le 20270110 ) ]]; then
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.window.outputs.active == 'true'
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Validate the parser and check the official HLTV announcements
+        if: steps.window.outputs.active == 'true'
+        id: check
+        run: |
+          python3 -B scripts/test_sync_official.py
+          python3 -B scripts/sync_official.py
+          if ! git diff --quiet -- official.json; then
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish only the reviewed results file
+        if: steps.check.outputs.updated == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          blob=$(git rev-parse HEAD:official.json)
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/official.json" \
+            -f branch=main -f sha="$blob" -f message="更新 HLTV 官方揭榜结果" \
+            -f content="$(base64 -w0 official.json)" --jq '.commit.html_url'
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'

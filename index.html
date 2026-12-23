@@ -349,24 +349,135 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 #printall{display:none}
 }
 @media print{.scope,.actions{display:none!important}}
+.hero .heroStats{background:#0b2033e8;border:1px solid #ffffff28;border-radius:12px;text-align:left;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:0;padding:18px 19px 13px;width:365px;color:white}
+.hero .heroStats:hover{background:#193d50;border-color:#75daba}
+.heroStats .meter{border:0;padding:0 0 0 15px;font-size:14px}
+.heroStats .meter:first-child{padding-left:0}
+.heroStats .meter:nth-child(2){border-inline:1px solid #ffffff33}
+.heroStats .meter b{font-size:34px;line-height:1.12;margin-bottom:5px;font-weight:750}
+.heroStats .meter small{font-size:16px;color:#aac4d5;font-weight:500}
+.heroStats .meter:nth-child(2) b{color:var(--teal)}
+.heroStats #revealNews{border:0;padding:0;grid-column:1/-1;font-size:14px;color:white;display:flex;align-items:center;gap:8px}
+#revealNews::after{content:'→';margin-left:auto;color:var(--teal)}
+#progressMarks{display:grid;grid-template-columns:repeat(20,1fr);grid-column:1/-1;gap:3px;margin:16px 0 11px;padding:0;border:0}
+#progressMarks i{height:5px;border-radius:1px;background:#344e60}
+#progressMarks i.exact{background:#71efc8}
+#progressMarks i.near{background:#84caff}
+#progressMarks i.miss{background:#ffb869}
+[data-nav=official]::before{content:'';display:inline-block;background:#03b785;width:7px;height:7px;border-radius:50%;margin:0 7px 2px 0}
+.revealGrid{display:grid;grid-template-columns:minmax(0,1fr) 302px;align-items:start;gap:22px}
+.revealTools,.statusPicker{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.revealTools{justify-content:space-between;margin-bottom:12px;color:var(--f);font-size:13px}
+.statusPicker button{font-weight:600;padding:6px 13px;color:#405a70}
+.statusPicker button[aria-pressed=true]{background:#14334a;border-color:#14334a;color:white}
+#checkBoard{text-align:left;white-space:normal;table-layout:fixed;font-size:16px}
+#checkBoard td,#checkBoard th{text-align:left;padding:13px 15px;overflow-wrap:anywhere}
+#checkBoard th:first-child,#checkBoard td:first-child{text-align:center;width:10%;font-weight:700}
+#checkBoard th:nth-child(2){width:30%}
+#checkBoard th:nth-child(3){width:30%}
+#checkBoard th{font-size:14px}
+#checkBoard td:last-child{font-size:14px}
+#checkBoard .unrevealed td{color:#667d8f}
+#checkBoard .unrevealed td:nth-child(2),#checkBoard .unrevealed td:last-child{font-size:14px}
+#checkBoard .bare,#checkBoard a{font-weight:700;color:#122d41}
+#checkBoard a{color:#006959}
+#checkBoard small{font-size:13px;color:var(--f);margin-left:10px}
+#checkBoard .hit{display:inline-block;border-radius:5px;padding:3px 9px;font-size:13px;font-weight:650}
+#checkBoard .exact{background:#dcf7eb;color:#00644b}
+#checkBoard .near{background:#e6f2ff;color:#175480}
+#checkBoard .miss{background:#fff1da;color:#884303}
+#checkBoard .resolved{background:#fbfefd}
+#checkBoard .blank td{width:100%;padding:36px 10px;color:var(--f);font-size:15px;font-weight:500}
+.officialAside,.scoreNotes{display:grid;gap:13px}
+.scoreNotes{border-radius:9px;background:white;border:1px solid var(--l);padding:18px;gap:9px;font-size:14px;color:var(--f)}
+.scoreNotes h3{margin:0;font-size:17px;color:var(--ink)}
+#tally div{display:flex;justify-content:space-between;align-items:baseline;line-height:2.1}
+#tally b{font-size:18px;color:#006956}
+#outsiders a{display:inline-block;margin-right:12px;font-weight:650}
+#outsiders p+p{margin-top:4px}
+#scheduleNote{margin-top:15px}
+.sourceCal{font-size:14px}
+#revealClock{font-size:13px;color:#526b7f}
+#compactScore{display:none}
+@media(max-width:1060px){.hero .heroStats{width:327px}.hero h1{font-size:clamp(30px,4vw,50px)}.revealGrid{grid-template-columns:1fr}.officialAside{grid-template-columns:1fr 1fr 1fr}.revealGrid>div{min-width:0}}
+@media(max-width:900px){.hero .heroStats{width:100%;max-width:100%}.actions{margin-top:12px}.hero .heroStats{padding:12px 16px 10px}.heroStats .meter b{font-size:24px}.heroStats .meter{font-size:12px}#progressMarks{margin:9px 0 6px}.heroStats #revealNews{font-size:13px}.hero{gap:16px}}
+@media(max-width:720px){
+#compactScore{display:block;margin:0 0 12px;color:#155144;background:#def4eb;border-radius:6px;padding:10px 6px;font-size:13px;font-weight:650;text-align:center}
+.tabs{scroll-padding:0 10px}
+#revealClock{font-size:12px}
+.officialAside{grid-template-columns:1fr}.revealGrid{gap:14px}.tabs{justify-content:flex-start;gap:16px;scrollbar-width:none}.tabs button{font-size:13px}
+#checkBoard th,#checkBoard td{padding:12px 3px;font-size:13px}
+#checkBoard th{font-size:12px}#checkBoard td:first-child,#checkBoard th:first-child{width:12%}
+#checkBoard th:nth-child(2),#checkBoard th:nth-child(3){width:29%}
+#checkBoard .unrevealed td:nth-child(2),#checkBoard .unrevealed td:last-child,#checkBoard td:last-child{font-size:12px}
+#checkBoard small{display:block;font-size:11px;margin:2px 0 0}
+#checkBoard .hit{font-size:11px;padding:3px 4px}
+.statusPicker button{font-size:12px;padding:6px 8px}
+#revealCount{display:none}.revealTools{margin-bottom:9px}
+#official .sectionbar{gap:6px}#official .sectionbar p,.sourceCal{font-size:13px}
+.hero h1{font-size:clamp(23px,7.95vw,43px)}
+.hero .heroStats{border-radius:8px}.heroStats .meter small{font-size:13px}
+}
+@media(max-width:360px){#checkBoard td,#checkBoard .bare{font-size:12px}.statusPicker button{padding-inline:6px}.hero .heroStats{padding:10px 9px 8px}}
+@media print{.hero .heroStats{display:none}}
 </style>
 </head>
 <body>
 <header>
  <div class="shell">
-  <div class="ribbon"><span><em>CS2</em> &nbsp; 赛季观察 &nbsp; / &nbsp; 2026</span><span>12 月 23 日 &nbsp; 揭榜前预测</span></div>
+  <div class="ribbon"><span><em>CS2</em> &nbsp; 赛季观察 &nbsp; / &nbsp; 2026</span><span>12 月 23 日 &nbsp; 预测封榜</span></div>
   <div class="hero"><div><h1>HLTV <i>Top 20</i> 群星预测</h1>
     <p>ZywOo 和 donk 全年 Rating 同为 1.37。<br>只看对阵世界前 20 战队的比赛，两人分别是 1.36 和 1.31。</p>
    <div class="actions"><button data-pair="0,1">对比 ZywOo 和 donk</button><a download href="HLTV-2026-Top20.xlsx">下载 Excel 底表 ↓</a></div></div>
-   <div class="heroStats"><span><b>24</b>授奖赛事</span><span><b>133</b>EVP</span><span><b>417</b>淘汰赛地图</span></div>
+   <button class="heroStats" data-tab="official" aria-label="查看官方排名和群星预测的命中情况">
+   <span class="meter"><b><strong id="scoreN">1</strong><small> / 20</small></b>已揭榜</span>
+   <span class="meter"><b id="scoreE"></b>名次命中</span>
+   <span class="meter"><b id="scoreH"></b>入围命中</span>
+   <span id="progressMarks" aria-hidden="true"></span>
+   <span id="revealNews" aria-live="polite"></span>
+   </button>
   </div>
  </div>
 </header>
 <nav aria-label="报告章节"><div class="shell tabs">
- <button data-nav="rank" class="on">预测榜单</button><button data-nav="read">逐人评析</button>
+ <button data-nav="rank" class="on">预测榜单</button><button data-nav="official">官方对照</button><button data-nav="read">逐人评析</button>
  <button data-nav="duel">选手对比</button><button data-nav="tiers">分档对照</button><button data-nav="event">赛事与权重</button><button data-nav="method">评选依据</button>
 </div></nav>
 <main class="shell">
+ <p id="revealAlert" class="hint" hidden>本次未能获取最新榜单，暂时显示上次核实的结果。<a href="https://www.hltv.org/news/46291/top-20-players-of-2026-introduction" target="_blank" rel="noopener noreferrer">核对 HLTV 日历 ↗</a></p>
+<section id="official" hidden>
+  <div class="sectionbar">
+    <div><h2>官方排名 vs 群星预测</h2>
+    <p>按官方名次逐一核对。点官方选手看 HLTV 原文，点预测选手看当时的理由。</p></div>
+    <div><a class="sourceCal" href="https://www.hltv.org/news/46291/top-20-players-of-2026-introduction" target="_blank" rel="noopener noreferrer">HLTV 揭榜日历 ↗</a> <span id="revealClock"> · 北京时间，每日零点揭榜</span></div>
+  </div>
+  <div id="compactScore"></div>
+  <div class="revealGrid">
+   <div>
+    <div class="revealTools">
+      <div class="statusPicker" role="group" aria-label="按命中情况筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="exact">名次命中</button><button data-kind="near">名次有差</button><button data-kind="miss">漏选</button></div>
+      <span id="revealCount" aria-live="polite"></span>
+    </div>
+    <div class="tablebox officialBox">
+      <table aria-label="HLTV 官方排名和群星同名次预测" id="checkBoard">
+       <thead><tr><th>名次</th><th>HLTV 官方</th><th>群星预测</th><th>命中情况</th></tr></thead>
+       <tbody id="results"></tbody>
+      </table>
+    </div>
+   </div>
+   <aside class="officialAside">
+    <div class="scoreNotes"><h3 id="revealTitle">当前战绩</h3>
+     <div id="tally"></div>
+     <p>入围命中包含名次命中。只统计已揭榜的选手，候补名单不计分。</p>
+    </div>
+    <div class="scoreNotes" id="outsiders"></div>
+    <div class="scoreNotes"><h3>原预测已锁定</h3><p>沿用 12 月 23 日视频里的 20 人和名次。切换对手排名、调整赛事权重都不会改变预测。</p>
+     <a href="https://github.com/Reicardo/Astra-hltv-top20-2026/blob/2faece009861a2c80393fb6be1cd1ad259ba94a1/README.md" target="_blank" rel="noopener noreferrer">查看原始榜单 ↗</a>
+    </div>
+   </aside>
+  </div>
+  <p class="hint" id="scheduleNote">日期按 HLTV 公布日历标注，前三名在 1 月 9 日颁奖礼揭晓。</p>
+</section>
  <section id="rank">
   <div class="sectionbar"><div><h2>年度选手预测榜</h2><p>点选手看评析，点表头排序。名次为独立预测。</p></div>
     <div class="tools"><input type="search" id="filter" placeholder="搜索选手或战队" aria-label="搜索选手或战队"><button id="resetsort">重置榜单</button><button title="完整报告使用默认权重" id="printall">打印全册</button></div>
@@ -631,6 +742,7 @@ function topSection(){
 }
 function show(id,scroll=true){
  active=id;
+ if(scroll && (id==='official'||location.hash==='#official'))history.replaceState(null,'',id==='official'?'#official':location.pathname+location.search);
  $all('main section').forEach(s=>s.hidden=s.id!==id);
  $all('[data-nav]').forEach(b=>{b.classList.toggle('on',b.dataset.nav===id);b.setAttribute('aria-pressed',b.dataset.nav===id)});
  if(id==='rank')board();
@@ -810,6 +922,118 @@ window.addEventListener('beforeprint',buildPrint);
 $('printall').onclick=()=>{buildPrint();window.print()}
 
 
+
+;(()=>{
+  const initial={"year": 2026, "results": [{"rank": 20, "name": "dem0n", "source": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20"}]};
+  const picks=P.filter(p=>p.rank>=1&&p.rank<=20).sort((a,b)=>a.rank-b.rank);
+  const norm=s=>s.trim().normalize('NFKC').toLowerCase();
+  const pickByName=new Map(picks.map(p=>[norm(p.name),p]));
+  const sourcePattern=/^https:\/\/www\.hltv\.org\/news\/[0-9]+\/top-20-players-of-2026-[a-z0-9-]+-(\d{1,2})$/i;
+  const cacheKey='astra:hltv-2026:official-v1';
+  let current=[],mode='all',loading=false,checked=0;
+  const article=r=>a(r.source,clean(r.name));
+  const tagRank=n=>String(n).padStart(2,'0');
+  function validate(doc){
+    if(doc?.year!==2026||!Array.isArray(doc.results)||!doc.results.length||doc.results.length>20)return false;
+    const numbers=new Set(),names=new Set();
+    for(const r of doc.results){
+      if(!Number.isInteger(r?.rank)||r.rank<1||r.rank>20||numbers.has(r.rank)||typeof r.name!=='string'||!/^[\p{L}\p{N}_.+-]{1,35}$/u.test(r.name)||names.has(norm(r.name)))return false;
+      if(typeof r.source!=='string'||(r.source!==src.rule&&Number(r.source.match(sourcePattern)?.[1])!==r.rank))return false;
+      numbers.add(r.rank);names.add(norm(r.name));
+    }
+    return true;
+  }
+  function accept(doc){
+    if(!validate(doc)||doc.results.length<current.length)return false;
+    const rows=doc.results.slice().sort((x,y)=>x.rank-y.rank);
+    if(current.some(x=>!rows.some(y=>x.rank===y.rank)))return false;
+    if(JSON.stringify(rows)!==JSON.stringify(current)){
+      current=rows;
+      draw();
+    }
+    return true;
+  }
+  function announced(rank){
+    if(rank<=3)return '1/10 颁奖礼';
+    const day=new Date(Date.UTC(2026,11,44-rank));
+    return (day.getUTCMonth()+1)+'/'+day.getUTCDate();
+  }
+  const kind=(p,n)=>!p?'miss':p.rank===n?'exact':'near';
+  function draw(){
+    const n=current.length,done=n===20;
+    const known=new Map(current.map(x=>[x.rank,x]));
+    const byName=new Map(current.map(x=>[norm(x.name),x.rank]));
+    const hits=current.filter(x=>pickByName.has(norm(x.name)));
+    const exact=hits.filter(x=>pickByName.get(norm(x.name)).rank===x.rank);
+    const missed=current.filter(x=>!pickByName.has(norm(x.name)));
+    const gap=hits.map(x=>Math.abs(pickByName.get(norm(x.name)).rank-x.rank));
+    $('progressMarks').innerHTML=Array.from({length:20},(_,i)=>{
+      const x=known.get(20-i);
+      return '<i class="'+(x?kind(pickByName.get(norm(x.name)),x.rank):'')+'"></i>';
+    }).join('');
+    $('scoreN').textContent=n;
+    $('compactScore').textContent='已揭榜 '+n+'/20　名次命中 '+exact.length+'/'+n+'　入围命中 '+hits.length+'/'+n;
+    $('revealClock').textContent=done?' · 已全部公布':n>=17?' · 北京时间 1 月 10 日颁奖礼':' · 北京时间，每日零点揭榜';
+    $('scoreE').innerHTML=exact.length+'<small> / '+n+'</small>';
+    $('scoreH').innerHTML=hits.length+'<small> / '+n+'</small>';
+    const latest=current[0];
+    $('revealNews').textContent=done?'最终战绩 · 查看完整对照':'最新揭榜　#'+latest.rank+' '+latest.name+'　·　查看对照';
+    $('revealTitle').textContent=done?'最终战绩':'已揭晓 '+n+' / 20 席';
+    $('tally').innerHTML=[['名次命中',exact.length+' / '+n],['入围命中',hits.length+' / '+n],['漏选',missed.length+' 人'],['入围者平均偏差',gap.length?f(gap.reduce((m,x)=>m+x,0)/gap.length,2)+' 名':'—']].map(([label,v])=>'<div><span>'+label+'</span><b>'+v+'</b></div>').join('');
+    $('outsiders').innerHTML='<h3>官方入选，群星漏选</h3><div>'+(missed.length?missed.map(article).join(' '):'暂无')+'</div>'+
+      (done?'<h3>群星预测中未入选</h3><div>'+(picks.filter(p=>!byName.has(norm(p.name))).map(name).join(' ')||'无')+'</div>':'<p>其余名次尚未全部公布，暂不判定预测选手落选。</p>');
+    const order=[...current.map(x=>x.rank),...picks.map(p=>p.rank).reverse().filter(r=>!known.has(r))];
+    let count=0;
+    $('results').innerHTML=order.map(rank=>{
+      const pred=picks[rank-1],x=known.get(rank);
+      const pr=x&&pickByName.get(norm(x.name)),status=x?kind(pr,rank):'pending';
+      if(mode!=='all'&&mode!==status)return '';
+      count++;
+      const correctRank=byName.get(norm(pred.name));
+      const result=status==='exact'?'名次命中':status==='miss'?'漏选':status==='near'?'相差 '+Math.abs(pr.rank-rank)+' 名':'待揭晓';
+      const extra=status==='near'?'<small>原预测 #'+pr.rank+'</small>':'';
+      const desc=correctRank&&correctRank!==rank?'<small>官方 #'+correctRank+'</small>':done&&!correctRank?'<small>未入选</small>':'';
+      return '<tr class="'+(x?'resolved':'unrevealed')+'"><td>'+tagRank(rank)+'</td><td>'+
+       (x?article(x):announced(rank))+'</td><td>'+name(pred)+desc+'</td><td>'+
+       (x?'<span class="hit '+status+'">'+result+'</span>'+extra:result)+'</td></tr>';
+    }).join('')||'<tr class="blank"><td colspan="4">已揭晓的名次中暂无这类结果</td></tr>';
+    $('revealCount').textContent=mode==='all'?'已揭晓 '+n+' 席':'筛选结果 '+count+' 席';
+    $('scheduleNote').textContent=done?'全部名次已公布。平均偏差只统计同时出现在两份榜单中的选手，按相差名次的绝对值求平均。':'表内日期按北京时间标注。前三名在北京时间 1 月 10 日凌晨的颁奖礼上揭晓。平均偏差只统计已确认入围的预测选手。';
+  }
+  document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{
+    mode=b.dataset.kind;
+    document.querySelectorAll('[data-kind]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));
+    draw();
+  });
+  async function sync(){
+    if(location.protocol==='file:'||document.hidden||loading||Date.now()-checked<60000)return;
+    checked=Date.now();loading=true;
+    let valid=false;
+    const expected=Date.now()>=Date.UTC(2027,0,9,21)?20:Math.min(17,Math.max(1,1+Math.floor((Date.now()-Date.UTC(2026,11,23,16))/86400000)));
+    const sites=['./official.json'];
+    if(location.hostname==='reicardo.github.io')sites.push('https://raw.githubusercontent.com/Reicardo/Astra-hltv-top20-2026/main/official.json');
+    for(const path of sites){
+      try{
+        const reply=await fetch(path,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(11000)});
+        if(!reply.ok)continue;
+        const doc=await reply.json();
+        if(!accept(doc))continue;
+        valid=true;
+        try{localStorage.setItem(cacheKey,JSON.stringify(doc))}catch{}
+        if(current.length>=expected)break;
+      }catch{}
+    }
+    $('revealAlert').hidden=valid;
+    loading=false;
+  }
+  accept(initial);
+  try{accept(JSON.parse(localStorage.getItem(cacheKey)))}catch{}
+  const openHash=()=>{if(location.hash==='#official'){show('official',false);window.scrollTo(0,0)}};
+  window.addEventListener('hashchange',openHash);
+  openHash();
+  document.addEventListener('visibilitychange',sync);
+  sync();setInterval(sync,600000);
+})();
 </script>
 </body>
 </html>

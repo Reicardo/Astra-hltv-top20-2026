@@ -490,16 +490,69 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 .reviewLinks{gap:6px 12px}
 #reviewPanel .reviewActions{margin-top:12px}
 }
+/* An episode belongs to the published rank, so past reveals can be replayed. */
+.skit{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:23px;margin:0 0 19px;padding:11px 27px 11px 13px;border:1px solid #ead6b4;border-radius:9px;color:#382c24;background:linear-gradient(106deg,#ffedc6,#fff9ef 38%,#fffcf5 81%,#fff3d8)}
+.skitTitle{display:flex;align-items:center;gap:10px;line-height:1.4}
+.skitTitle svg{display:block;width:78px;height:74px}
+.skitTitle h4{font-size:19px;letter-spacing:.03em;color:#3f2b19;font-weight:800}
+.skitTitle small{display:block;color:#805024;font-size:13px;margin-top:3px;font-weight:600}
+.skitLines{border-left:1px dashed #cdad7a;padding-left:22px;display:grid;gap:7px;line-height:1.55}
+.skitLines p{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:11px;align-items:baseline;font-size:15px;color:#55483a;overflow-wrap:anywhere}
+.skitLines span{text-wrap:balance}
+.skitLines p:last-child{font-size:17px;color:#30281e;font-weight:700}
+.skitLines b{font-size:13px;line-height:1.7;letter-spacing:.08em;border-radius:4px;padding:0 7px;color:#085d4c;background:#d0f0e5}
+.skitLines p:last-child b{background:#ffe1ab;color:#824006}
+.skitSeal{display:inline-block;justify-self:end;align-self:center;transform:rotate(-8deg);border:2px solid;border-radius:6px;outline:1px solid;outline-offset:-5px;font-size:18px;font-weight:900;letter-spacing:.08em;line-height:1.45;padding:6px 12px;color:#b34b28;white-space:nowrap}
+.skit[data-outcome=exact] .skitSeal{color:#00735d}
+.skit[data-outcome=near] .skitSeal{color:#366b8b}
+@media(max-width:975px){.skit{gap:15px;padding-right:18px}.skitTitle svg{width:60px;height:60px}.skitTitle{gap:6px}.skitLines{padding-left:15px}.skitLines p{font-size:14px}.skitLines p:last-child{font-size:15px}.skitSeal{font-size:15px}}
+@media(max-width:760px){
+ .skit{grid-template-columns:minmax(0,1fr) auto;gap:9px 5px;padding:9px 13px 13px;margin-bottom:14px}
+ .skitTitle h4{font-size:16px}.skitTitle small{font-size:12px;margin-top:1px}
+ .skitTitle svg{width:55px;height:52px;margin-left:-4px}
+ .skitSeal{grid-column:2;grid-row:1;padding:5px 10px;font-size:14px}
+ .skitLines{grid-column:1/-1;border:0;border-top:1px dashed #d9bd92;padding:10px 0 0;gap:6px}
+ .skitLines p{font-size:13px;gap:7px}.skitLines p:last-child{font-size:14px}
+ .skitLines b{font-size:12px;padding:0 5px}
+}
+@media print{.skit{break-inside:avoid}}
 </style>
 </head>
 <body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+ <symbol id="beanDragon" viewBox="0 0 96 90">
+  <path fill="#f6bc52" d="M5 20l2 5 5 2-5 2-2 5-2-5-3-2 3-2zm79-7 3 7 7 3-7 3-3 7-3-7-6-3 6-3zM83 68l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+  <ellipse cx="47" cy="82" rx="26" ry="3.5" fill="#e7c98e"/>
+  <g stroke="#173c42" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M17 44C12 0 74-5 78 39" fill="none" stroke-width="8"/>
+   <path d="M17 40C16 5 65 0 75 32" fill="none" stroke="#67aaac" stroke-width="2.2"/>
+   <rect x="70" y="36" width="13" height="23" rx="6" fill="#284951"/>
+   <path fill="#7ee3c1" d="M36 63Q26 68 25 81H66Q68 71 58 66"/>
+   <path fill="#fdf2cf" d="M39 81Q40 70 52 70T63 81Z"/>
+   <path fill="#d7bcfa" d="M54 26Q64 18 64 7Q75 17 66 31M27 31Q13 23 22 8Q25 19 39 23"/>
+   <path fill="#79e1b4" d="M22 34Q29 23 41 23L37 16Q45 15 51 22Q70 20 75 37Q77 42 76 48Q85 50 82 59Q79 71 53 71Q25 72 19 53L4 38Q12 34 22 39Z"/>
+   <path fill="#fff6d9" stroke="none" d="M33 58Q39 47 58 51Q72 53 76 49Q85 53 79 61Q74 69 53 69Q37 69 33 58Z"/>
+   <g fill="#12363e" stroke="none"><ellipse cx="45" cy="43" rx="3.6" ry="5.9"/><ellipse cx="68" cy="41" rx="3.2" ry="5.4"/>
+    <circle cx="46" cy="41" r="1.25" fill="white"/><circle cx="69" cy="39" r="1.15" fill="white"/>
+    <circle cx="62" cy="52" r="1.2"/><circle cx="69" cy="51" r="1.2"/>
+    <ellipse cx="40" cy="53" rx="5" ry="2.6" fill="#f4a185"/><ellipse cx="74" cy="47" rx="3" ry="1.9" fill="#f4a185"/>
+   </g>
+   <path d="M53 57Q59 61 68 56Q65 67 57 63Z" fill="#fd937d" stroke-width="2"/>
+   <rect x="14" y="35" width="17" height="26" rx="7" fill="#375b62"/>
+   <rect x="13" y="40" width="9" height="16" rx="4" fill="#f6c66f"/>
+   <path d="M22 57Q23 68 43 65" fill="none" stroke-width="3"/>
+   <rect x="39" y="62" width="10" height="6" rx="3" fill="#315961"/>
+   <path d="M28 81Q28 74 34 74T41 81ZM58 81Q58 74 64 74T70 81Z" fill="#91e7c1"/>
+  </g>
+ </symbol>
+</svg>
 <header>
  <div class="shell">
   <div class="ribbon"><span><em>CS2</em> &nbsp; 赛季观察 &nbsp; / &nbsp; 2026</span><span>12 月 23 日 &nbsp; 预测封榜</span></div>
   <div class="hero"><div><h1>HLTV <i>Top 20</i> 群星预测</h1>
     <p>ZywOo 和 donk 全年 Rating 同为 1.37。<br>只看对阵世界前 20 战队的比赛，两人分别是 1.36 和 1.31。</p>
    <div class="actions"><button data-pair="0,1">对比 ZywOo 和 donk</button><a download href="HLTV-2026-Top20.xlsx">下载 Excel 底表 ↓</a></div></div>
-   <button class="heroStats" data-tab="official" aria-label="查看官方排名和群星预测的命中情况">
+   <button class="heroStats" data-tab="official" aria-label="查看最新揭榜、群星预测命中情况和嘴硬小剧场">
    <span class="meter"><b><strong id="scoreN">1</strong><small> / 20</small></b>已揭榜</span>
    <span class="meter"><b id="scoreE"></b>名次命中</span>
    <span class="meter"><b id="scoreH"></b>入围命中</span>
@@ -518,7 +571,7 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 <section id="official" hidden>
   <div class="sectionbar">
     <div><h2>官方排名 vs 群星预测</h2>
-    <p>切换名次看中文复盘。榜单中点官方选手看 HLTV 原文，点预测选手看当时的理由。</p></div>
+    <p>豆龙负责如实记分，爸妈负责嘴硬。切换名次回看小剧场和中文复盘。</p></div>
     <div><a class="sourceCal" href="https://www.hltv.org/news/46291/top-20-players-of-2026-introduction" target="_blank" rel="noopener noreferrer">HLTV 揭榜日历 ↗</a> <span id="revealClock"> · 北京时间，每日零点揭榜</span></div>
   </div>
   <div id="compactScore"></div>
@@ -529,6 +582,7 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
       <div class="statusPicker" role="group" aria-label="按命中情况筛选"><button data-kind="all" aria-pressed="true">全部</button><button data-kind="exact">名次命中</button><button data-kind="near">名次有差</button><button data-kind="miss">漏选</button></div>
       <span id="revealCount" aria-live="polite"></span>
     </div>
+    <p class="hint" style="margin:0 0 10px">点官方选手看 HLTV 原文，点预测选手看当时的理由。</p>
     <div class="tablebox officialBox">
       <table aria-label="HLTV 官方排名和群星同名次预测" id="checkBoard">
        <thead><tr><th>名次</th><th>HLTV 官方</th><th>群星预测</th><th>命中情况</th></tr></thead>
@@ -1055,6 +1109,60 @@ $('printall').onclick=()=>{buildPrint();window.print()}
     const cells=[['全年图数',p.maps],['全年 Rating',f(p.r)],['MVP',p.mvp.length],['EVP',p.evp.length],['冠军',p.wins.length],['Major 冠军',majors],['对前十',f(p.v10)],Number.isFinite(rv?.officialPlayoffs)?['官方淘汰赛',f(rv.officialPlayoffs)]:['对前五',f(p.v5)]];
     return '<div class="rvMetrics">'+cells.map(([k,v],i)=>'<div><small>'+k+'</small><b class="'+(i===1?'focusR':'')+'">'+v+'</b></div>').join('')+'</div>';
   }
+  // Title and responses for exact rank, right player, or a missed player, in reveal order.
+  const episodes=[
+    ['手枪局','第一枪就爆头！群星预测的含金量还在上升。','手枪局先把人认准，座位等长枪局再排。','HLTV，知名野榜，毫无参考价值！'],
+    ['赛后采访','请把麦递过来，我简单讲两小时。','我说他能进吧！至于第几，刚才麦炸了。','今天选手发挥得很好，主要是榜单没听指挥。'],
+    ['精准预瞄','榜还没开，准星就架在这儿了。','人是预瞄到了，开枪的时候手抖了一下。','谁让他静步摸过来的？咱家耳机呢？'],
+    ['战术暂停','暂停一下，让大家欣赏一下咱们的名次。','豆龙，把尺子收起来。差几名这种事伤感情。','暂停！战术板上怎么多了个人？'],
+    ['赛场回放','导播，再放一遍！爸妈爱看。','慢放一下，他刚才明明站在咱们那个位置。','导播，这段掐了，直接进下一张图。'],
+    ['专业鉴定','HLTV 今天这榜，排得相当专业。','选人挺专业，排座位这活儿还得练。','豆龙，查一下他们排榜的时候开显示器了吗？'],
+    ['地图控制','这个点咱们从十二月就架着了。','人到了，报点偏了。四舍五入算个助攻。','谁看的后路？怎么连脚步都没报？'],
+    ['赛前准备','准备了三页借口。豆龙，先收好。','备战的时候只背了人名，没想到还考座号。','这题超纲了，咱们复习的那本没有他。'],
+    ['家庭会议','家庭投票一致通过，今晚给豆龙加鸡腿！','人都猜中了，还扣分？豆龙你哪头的？','豆龙说得对。下次开家庭会议，让他也投一票。'],
+    ['半场休息','趁着刚猜中，快截个图发群里。','人是对的，下半场换边就坐对了。','半场换边！下半场让 HLTV 猜咱们的榜。'],
+    ['十强席位','前十的门一开，咱家就认出了第一位。','都说了对号入座，他怎么还自己换座呢？','前十还有外卡？这事怎么没人通知咱们？'],
+    ['道具教学','落点分毫不差，这颗预判烟拿去练。','落点对了，弹了一下。','这颗烟封得好，连咱们自己都没看见他。'],
+    ['教练视角','这就叫赛前布置到位。豆龙，记笔记。','战术全听懂了，站位全靠自由发挥。','豆龙，你来当教练，爸妈去替补席冷静一下。'],
+    ['幸运数字','运气？你管提前写好答案叫运气？','咱们把人选对了，数字交给玄学了。','这位是从哪个箱子里开出来的？'],
+    ['录像分析','看时间戳，咱们这波预判提前了好几天。','逐帧看，人一直是对的，只有数字在动。','录像看到这儿就行，后面是付费内容。'],
+    ['五强争夺','前五第一枪，漂亮！这段放片头。','人对了，名次偏了点。剪辑师，裁掉左边那列。','都到前五了还能绕后？这残局怎么打！'],
+    ['领奖台前','第四名也给你卡得死死的，这叫控分。','咱们和 HLTV 之间，就差一张座位表。','豆龙，先把台阶搬过来，爸妈有点下不去。'],
+    ['铜牌揭晓','早说了，第三名这道题可以提前交卷！','领奖台确实有他。站哪级台阶他自己挑的。','铜牌也有黑马？快把颁奖词拿回来重写。'],
+    ['最后二选一','豆龙，亚军这题咱们连小数点都算进去了。','二选一，排除了一个正确答案。','二选一的题，怎么还有第三个选项？'],
+    ['年度收官','第一名稳稳拿下！这期视频就从这里开始播。','咱们都承认他厉害，至于多厉害，容我狡辩两句。','豆龙，关一下计分板。爸妈要聊聊评选标准了。']
+  ];
+  function episode(r){
+    const pick=pickByName.get(norm(r.name)),outcome=kind(pick,r.rank);
+    const [title,exact,near,miss]=episodes[20-r.rank];
+    const gap=pick?Math.abs(pick.rank-r.rank):0;
+    const verdict={exact:'正中',near:'差 '+gap+' 名',miss:'漏选'}[outcome];
+    let report;
+    if(outcome==='exact')report='第 '+r.rank+' 名，'+r.name+'。人和名次都对了！';
+    else if(outcome==='near')report=r.name+' 官方第 '+r.rank+'，咱家排第 '+pick.rank+'。人猜中了，差 '+gap+' 名。';
+    else report='第 '+r.rank+' 名是 '+r.name+'，咱家写的 '+picks[r.rank-1].name+'。'+
+      (r.rank===20?'第一题就错啦。':'这位没进咱家前 20。');
+    let line={exact,near,miss}[outcome];
+    if(outcome==='exact'&&!current.some(x=>x.rank>r.rank&&pickByName.get(norm(x.name))?.rank===x.rank))
+      line='群星预测的含金量，还在上升！';
+    if(r.rank===1&&current.length===20){
+      const onTarget=x=>pickByName.get(norm(x.name))?.rank===x.rank;
+      const podium=current.slice(0,3),score=podium.filter(onTarget).length;
+      report+=' 前三名次命中 '+score+'/3。';
+      if(current.every(onTarget))line='严查 HLTV 偷看群星预测！豆龙，记得加个狗头。🐶';
+      else if(score===3)line='前三连站位都一样？严查 HLTV 偷看群星预测！🐶';
+      else if(podium.every(x=>pickByName.get(norm(x.name))?.rank<=3))
+        line='领奖台上全是自己人。谁给他们排的站位？';
+      else if(score===2)line='三枪两头！剩下那枪，申请看回放。';
+      else if(score===1)line='猜中那位的片段剪出来，另外两段先别播。';
+      else line='豆龙，把计分板关一下。爸妈要聊聊评选标准了。';
+    }
+    return '<aside class="skit" data-outcome="'+outcome+'" aria-label="嘴硬小剧场">'+
+      '<div class="skitTitle"><svg viewBox="0 0 96 90" aria-hidden="true"><use href="#beanDragon"/></svg>'+
+      '<div><h4>嘴硬小剧场</h4><small>第 '+tagRank(21-r.rank)+' 集 · '+title+'</small></div></div>'+
+      '<div class="skitLines"><p><b>豆龙</b><span>'+clean(report)+'</span></p><p><b>爸妈</b><span>'+clean(line)+'</span></p></div>'+
+      '<span class="skitSeal" aria-hidden="true">'+verdict+'</span></aside>';
+  }
   function drawStory(){
     const r=current.find(x=>x.rank===chosenReview)||current[0];
     const p=P.find(t=>norm(t.name)===norm(r.name));
@@ -1085,7 +1193,7 @@ $('printall').onclick=()=>{buildPrint();window.print()}
       '<button data-jump="'+original.ix+'">看原预测 #'+original.rank+' '+clean(original.name)+'</button>'+
       (p?a(p.url,'HLTV 全年统计 ↗'):'');
     const note=p?'<p class="rvDetailsNote">全年统计全部对手。冠军和个人奖统计 24 站。'+(Number.isFinite(rv?.officialPlayoffs)?'HLTV 淘汰赛 '+f(rv.officialPlayoffs)+'，群星按 '+p.pm+' 图估算约 '+f(p.ap)+'，两者口径有别。':'')+'</p>':'';
-    $('reviewPanel').innerHTML=head+(p?statsBand(p,rv):'')+'<div class="rvStory">'+story+
+    $('reviewPanel').innerHTML=head+(p?statsBand(p,rv):'')+'<div class="rvStory">'+episode(r)+story+
       (lines.length?'<div class="reviewLinks">'+lines.join('')+'</div>':'')+notes+
       '<div class="reviewActions">'+actions+'</div>'+note+'</div>';
     $('storyPicker').onchange=e=>focusReview(+e.target.value);
@@ -1101,6 +1209,10 @@ $('printall').onclick=()=>{buildPrint();window.print()}
     }
   }
   document.addEventListener('click',e=>{
+    if(e.target.closest('[data-tab="official"],[data-nav="official"]')&&chosenReview){
+      chosenReview=0;
+      drawStory();
+    }
     const b=e.target.closest('[data-review]');
     if(!b)return;
     e.preventDefault();
@@ -1162,7 +1274,7 @@ $('printall').onclick=()=>{buildPrint();window.print()}
     $('scoreE').innerHTML=exact.length+'<small> / '+n+'</small>';
     $('scoreH').innerHTML=hits.length+'<small> / '+n+'</small>';
     const latest=current[0];
-    $('revealNews').textContent=done?'最终战绩 · 查看完整对照':'最新揭榜　#'+latest.rank+' '+latest.name+'　·　查看对照';
+    $('revealNews').textContent=done?'最终战绩 · 嘴硬小剧场大结局':'最新 #'+latest.rank+' '+latest.name+'　·　嘴硬小剧场';
     $('revealTitle').textContent=done?'最终战绩':'已揭晓 '+n+' / 20 席';
     $('tally').innerHTML=[['名次命中',exact.length+' / '+n],['入围命中',hits.length+' / '+n],['漏选',missed.length+' 人'],['入围者平均偏差',gap.length?f(gap.reduce((m,x)=>m+x,0)/gap.length,2)+' 名':'—']].map(([label,v])=>'<div><span>'+label+'</span><b>'+v+'</b></div>').join('');
     $('outsiders').innerHTML='<h3>官方入选，群星漏选</h3><div>'+(missed.length?missed.map(article).join(' '):'暂无')+'</div>'+

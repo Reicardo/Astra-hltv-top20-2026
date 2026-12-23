@@ -1,0 +1,289 @@
+[
+  {
+    "rank": 20,
+    "name": "dem0n",
+    "source": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
+    "review": {
+      "headline": "全年 1.09，dem0n 靠什么挤进前 20？",
+      "officialPlayoffs": 1.13,
+      "why": [
+        "dem0n 在新秀年帮 FUT 打进六项重要赛事的淘汰赛，靠两枚 EVP 险胜第 20 名的竞争。最关键的是电竞世界杯。这是全年分量第四重的赛事，他在淘汰赛打出队内最高的 1.21，拿到了 Elite 级 EVP。",
+        "春季布加勒斯特的另一枚 EVP，再加上新加坡 Major、波尔图和亚特兰大三次 VP，让他除了世界杯的高峰，还有多站表现支撑。在新加坡，他离 EVP 只差一点。",
+        "他的淘汰赛 Rating 为 1.13，并列第 13，生死战也有 1.11。对世界前三的 1.10 排在第 11。这样的硬仗表现帮他拿到最后一席，奖项数量则让他难以赶上前面 19 人。"
+      ],
+      "compare": [
+        "我们选 Magnojez 看中三点，全年 84.5 的 ADR、对前五 38 图的 1.10，以及 Thunderpick 唯一一枚 EVP。但在 Elite 及以上赛事，dem0n 打了 75 图，Magnojez 只打了 36 图。",
+        "疏漏出在初筛。dem0n 没进当时考察的 29 人。沿用原权重回算，两人各有两枚 EVP，荣誉分几乎持平，dem0n 还以 0.87 略高于 Magnojez 的 0.86。我们也没给 VP 计分，低估了他的稳定性。",
+        "下次选最后几席，应该把拿过 Elite 及以上 EVP 的选手都看一遍，再比硬仗表现。这里只对照两份榜单的第 20 名，HLTV 没说这两人是最后的直接竞争者。"
+      ],
+      "vp": [
+        110,
+        121,
+        117
+      ],
+      "focus": "世界杯淘汰赛打出队内最高的 1.21，拿到全年分量第四重赛事的 EVP。",
+      "context": "HLTV 的淘汰赛 Rating 为 1.13。群星预测按 11 个系列赛的 30 张地图加权估算为 1.14，两者统计范围有差别。"
+    },
+    "playerData": {
+      "name": "dem0n",
+      "nat": "Ukraine",
+      "url": "https://www.hltv.org/stats/players/20584/dem0n?csVersion=CS2&endDate=2026-12-31&startDate=2026-01-01",
+      "full": "Dmytro 'dem0n' Myroshnychenko",
+      "maps": 173,
+      "rounds": 3755,
+      "diff": 0.93,
+      "eco": 2.29,
+      "swing": 0.38,
+      "r": 1.09,
+      "t": 1.12,
+      "ct": 1.07,
+      "dpr": 0.65,
+      "kast": 72.3,
+      "mk": 17.4,
+      "adr": 74,
+      "kpr": 0.69,
+      "kprw": 0.94,
+      "op": 17.2,
+      "v5": 1.07,
+      "n5": 49,
+      "v10": 1.04,
+      "n10": 76,
+      "v20": 1.06,
+      "n20": 128,
+      "v30": 1.08,
+      "n30": 146,
+      "v50": 1.1,
+      "n50": 166,
+      "kd": 145,
+      "esrc": "https://www.hltv.org/stats/players/events/20584/dem0n?csVersion=CS2&endDate=2026-12-31&startDate=2026-01-01",
+      "es": [
+        {
+          "p": "5-8th",
+          "title": "PGL Major Singapore 2026",
+          "team": "FUT",
+          "m": 9,
+          "k": 0.78,
+          "d": 0.62,
+          "diff": 28,
+          "r": 1.19,
+          "id": 110
+        },
+        {
+          "p": "1-2nd",
+          "title": "PGL Major Singapore 2026 Stage 2",
+          "team": "FUT",
+          "m": 4,
+          "k": 0.88,
+          "d": 0.66,
+          "diff": 20,
+          "r": 1.43,
+          "id": null
+        },
+        {
+          "p": "7-8th",
+          "title": "BLAST Rivals 2026 Season 2",
+          "team": "FUT",
+          "m": 6,
+          "k": 0.62,
+          "d": 0.73,
+          "diff": -15,
+          "r": 0.94,
+          "id": 126
+        },
+        {
+          "p": "5-8th",
+          "title": "PGL Masters Bucharest 2026",
+          "team": "FUT",
+          "m": 9,
+          "k": 0.78,
+          "d": 0.62,
+          "diff": 31,
+          "r": 1.23,
+          "id": 124
+        },
+        {
+          "p": "7-8th",
+          "title": "BLAST Open Porto 2026",
+          "team": "FUT",
+          "m": 9,
+          "k": 0.78,
+          "d": 0.61,
+          "diff": 31,
+          "r": 1.3,
+          "id": 121
+        },
+        {
+          "p": "2nd",
+          "title": "Esports World Cup 2026",
+          "team": "FUT",
+          "m": 16,
+          "k": 0.75,
+          "d": 0.66,
+          "diff": 32,
+          "r": 1.17,
+          "id": 104
+        },
+        {
+          "p": "9-16th",
+          "title": "BLAST Bounty 2026 Season 2",
+          "team": "FUT",
+          "m": 5,
+          "k": 0.66,
+          "d": 0.66,
+          "diff": 0,
+          "r": 1.01,
+          "id": null
+        },
+        {
+          "p": "9-11th",
+          "title": "IEM Cologne Major 2026",
+          "team": "FUT",
+          "m": 14,
+          "k": 0.65,
+          "d": 0.7,
+          "diff": -12,
+          "r": 0.98,
+          "id": 118
+        },
+        {
+          "p": "1-2nd",
+          "title": "IEM Cologne Major 2026 Stage 2",
+          "team": "FUT",
+          "m": 5,
+          "k": 0.75,
+          "d": 0.6,
+          "diff": 16,
+          "r": 1.25,
+          "id": null
+        },
+        {
+          "p": "9-12th",
+          "title": "IEM Atlanta 2026",
+          "team": "FUT",
+          "m": 7,
+          "k": 0.74,
+          "d": 0.61,
+          "diff": 21,
+          "r": 1.25,
+          "id": 117
+        },
+        {
+          "p": "7-8th",
+          "title": "BLAST Rivals 2026 Season 1",
+          "team": "FUT",
+          "m": 5,
+          "k": 0.68,
+          "d": 0.68,
+          "diff": 0,
+          "r": 1.14,
+          "id": 116
+        },
+        {
+          "p": "1st",
+          "title": "PGL Bucharest 2026",
+          "team": "FUT",
+          "m": 15,
+          "k": 0.68,
+          "d": 0.57,
+          "diff": 35,
+          "r": 1.16,
+          "id": 114
+        },
+        {
+          "p": "4th",
+          "title": "ESL Pro League Season 23 Finals",
+          "team": "FUT",
+          "m": 9,
+          "k": 0.65,
+          "d": 0.72,
+          "diff": -14,
+          "r": 0.97,
+          "id": 113
+        },
+        {
+          "p": "6-8th",
+          "title": "ESL Pro League Season 23 Stage 2",
+          "team": "FUT",
+          "m": 12,
+          "k": 0.63,
+          "d": 0.69,
+          "diff": -12,
+          "r": 0.97,
+          "id": null
+        },
+        {
+          "p": "1-2nd",
+          "title": "ESL Pro League Season 23 Stage 1",
+          "team": "FUT",
+          "m": 8,
+          "k": 0.62,
+          "d": 0.59,
+          "diff": 5,
+          "r": 0.97,
+          "id": null
+        },
+        {
+          "p": "9-11th",
+          "title": "PGL Cluj-Napoca 2026",
+          "team": "FUT",
+          "m": 13,
+          "k": 0.62,
+          "d": 0.69,
+          "diff": -23,
+          "r": 0.98,
+          "id": 96
+        },
+        {
+          "p": "9-12th",
+          "title": "IEM Kraków 2026",
+          "team": "FUT",
+          "m": 8,
+          "k": 0.65,
+          "d": 0.7,
+          "diff": -7,
+          "r": 1.04,
+          "id": 111
+        },
+        {
+          "p": "5-8th",
+          "title": "IEM Kraków 2026 Stage 1",
+          "team": "FUT",
+          "m": 7,
+          "k": 0.69,
+          "d": 0.63,
+          "diff": 10,
+          "r": 1.14,
+          "id": null
+        },
+        {
+          "p": "9-12th",
+          "title": "IEM Rio 2026 Closed Qualifier",
+          "team": "FUT",
+          "m": 7,
+          "k": 0.71,
+          "d": 0.69,
+          "diff": 2,
+          "r": 1.11,
+          "id": null
+        },
+        {
+          "p": "9-16th",
+          "title": "BLAST Bounty 2026 Season 1",
+          "team": "FUT",
+          "m": 5,
+          "k": 0.63,
+          "d": 0.65,
+          "diff": -3,
+          "r": 1,
+          "id": null
+        }
+      ],
+      "team": "FUT",
+      "msrc": "https://www.hltv.org/stats/players/matches/20584/dem0n?csVersion=CS2&endDate=2026-12-31&startDate=2026-01-01",
+      "nom": [
+        "Support"
+      ],
+      "posrate": 59.5
+    }
+  }
+]

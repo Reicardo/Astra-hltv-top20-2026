@@ -420,6 +420,76 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 }
 @media(max-width:360px){#checkBoard td,#checkBoard .bare{font-size:12px}.statusPicker button{padding-inline:6px}.hero .heroStats{padding:10px 9px 8px}}
 @media print{.hero .heroStats{display:none}}
+.reviewPanel{background:white;border:1px solid #cddfe4;border-radius:10px;margin:0 0 24px;overflow:hidden}
+.reviewHead,.reviewNav,.reviewLinks,.reviewTeam,.reviewActions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.reviewHead{background:#102b40;color:white;padding:15px 22px;justify-content:space-between;gap:15px}
+.reviewHead h3{font-size:26px;line-height:1.25;margin:0;color:white}
+.reviewHead .rankmark{font-weight:800;color:#8af2c9;font-size:24px;font-style:italic}
+.reviewHead .reviewTeam small{font-size:14px;color:#cbe0ec}
+.reviewHead .reviewNav{gap:12px;font-size:13px;color:#d2e6f3}
+.reviewNav select{background:#1b3b52;border-color:#4d6c80;color:white;padding:6px 10px;max-width:190px}
+.rvMetrics{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));background:#f0f8f7;padding:16px 0}
+.rvMetrics div{border-inline-start:1px solid #cfe1e1;text-align:center}
+.rvMetrics div:first-child{border:0}
+.rvMetrics b{display:block;font-size:23px;line-height:1.35;color:#102b40}
+.rvMetrics b.focusR{color:#006958}
+.rvMetrics small{color:#425d6c;font-size:13px}
+.rvStory{padding:18px 22px 14px}
+.rvStory h3{margin:0;font-size:22px;letter-spacing:-.02em}
+.rvCols{display:grid;grid-template-columns:1fr 1fr;gap:42px;margin:13px 0 17px}
+.rvCols>div+div{border-left:1px solid var(--l);padding-left:23px;margin-left:-20px}
+.rvCols h4{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:17px;color:#065e52}
+.rvCols h4:before{content:'';display:inline-block;width:4px;height:17px;background:#14a385;border-radius:3px}
+.rvCols>div+div h4{color:#275578}
+.rvCols>div+div h4:before{background:#6797bb}
+.rvCols p{font-size:15px;line-height:1.8;color:#1d384c}
+.rvCols a{font-size:13px;font-weight:500;margin-left:auto}
+.reviewLinks{border-top:1px solid #dde8ea;gap:8px 22px;padding-top:13px;color:var(--f);font-size:13px}
+.reviewLinks b{color:#254c60}
+.reviewLinks a{white-space:normal}
+.reviewActions{margin-top:15px;gap:8px;font-size:14px}
+.reviewActions button:first-child{background:#0b6858;color:white;border-color:#0b6858;font-weight:600}
+.reviewActions button:first-child:hover{background:#164636}
+.reviewActions a{margin-left:auto}
+#reviewPanel summary{color:var(--g);font-size:14px;font-weight:600}
+#reviewPanel details{margin-top:13px;border-top:1px solid #dce7ec;padding:10px 0 0}
+#reviewPanel details[open] summary{margin-bottom:10px}
+#reviewPanel .medals{margin-bottom:8px}
+#reviewPanel .vpNote,.rvStory .footNote{font-size:13px;color:var(--f);margin-top:10px}
+#reviewPanel .pendingReview{padding:8px 0 13px;color:var(--f)}
+.reviewGo{border:0;display:inline-block;margin-left:12px;padding:1px 6px;font-size:12px;background:#e4f2ee;color:#006550;font-weight:600}
+.reviewGo:hover{background:#c4e8df}
+#newly{margin:18px 0}
+#newly td:nth-child(2),#newly th:nth-child(2){text-align:left;position:sticky;left:0;background:#f9fdfc}
+#newly .sectionbar{margin:0 0 10px}
+#newly tr.jump{cursor:pointer}
+#officialReview .reviewJump{display:inline-block}
+#reviewPanel .reviewActions button{font-size:14px}
+.reviewProfile{text-align:left;display:flex;align-items:center;gap:14px;margin:8px 0;flex-wrap:wrap}
+.reviewProfile button{color:var(--g);font-weight:650}
+#reviewPanel .rvDetailsNote{margin-top:12px;font-size:13px;color:#415e6c}
+@media(max-width:900px){
+.rvMetrics{grid-template-columns:repeat(4,1fr);row-gap:10px;padding:12px 0}
+.rvMetrics div:nth-child(5){border-left:0}
+.rvCols{gap:22px}.rvCols>div+div{padding-left:14px;margin-left:-10px}
+}
+@media(max-width:740px){
+.reviewHead{padding:12px 13px;gap:8px 12px}
+.reviewHead h3,.reviewHead .rankmark{font-size:21px}
+.reviewNav select{font-size:12px;max-width:145px}
+.reviewHead .reviewNav{gap:5px;font-size:12px}
+.reviewTeam{gap:7px}.reviewHead .reviewTeam small{font-size:12px}
+.rvStory{padding:13px 14px}.rvStory h3{font-size:18px}
+.rvCols{display:block;margin-top:12px}
+.rvCols>div+div{border-left:0;border-top:1px solid var(--l);padding:13px 0 0;margin:13px 0 0}
+.rvCols h4{font-size:15px;margin-bottom:7px}.rvCols p{font-size:14px;line-height:1.75}
+.rvMetrics b{font-size:19px}.rvMetrics small{font-size:12px}
+#reviewPanel .reviewActions button{font-size:13px}
+.reviewActions{gap:8px}.reviewActions a{margin-left:0;font-size:13px}
+.reviewGo{margin:4px 0 0;display:block;font-size:11px;padding:2px 4px}
+.reviewLinks{gap:6px 12px}
+#reviewPanel .reviewActions{margin-top:12px}
+}
 </style>
 </head>
 <body>
@@ -448,10 +518,11 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 <section id="official" hidden>
   <div class="sectionbar">
     <div><h2>官方排名 vs 群星预测</h2>
-    <p>按官方名次逐一核对。点官方选手看 HLTV 原文，点预测选手看当时的理由。</p></div>
+    <p>切换名次看中文复盘。榜单中点官方选手看 HLTV 原文，点预测选手看当时的理由。</p></div>
     <div><a class="sourceCal" href="https://www.hltv.org/news/46291/top-20-players-of-2026-introduction" target="_blank" rel="noopener noreferrer">HLTV 揭榜日历 ↗</a> <span id="revealClock"> · 北京时间，每日零点揭榜</span></div>
   </div>
   <div id="compactScore"></div>
+  <div id="reviewPanel" class="reviewPanel"></div>
   <div class="revealGrid">
    <div>
     <div class="revealTools">
@@ -490,6 +561,8 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
   <div class="phonehint">向左滑动表格，可查看淘汰赛、决赛和个人荣誉。</div>
   <div class="ranking"><div class="tablebox"><table id="board"></table></div><aside id="leader"></aside></div>
   <div class="hint">选 All 可查看视频中的全年 Rating 3.0。带 ≈ 的数值按图数估算，分级 R 另计赛事权重。MVP、EVP 和冠军统计 24 站，Major 冠军包含在冠军总数内。<span id="adjustNote"></span></div>
+  <div id="newly" hidden><div class="sectionbar"><div><h2>揭榜后补录</h2><p>这些选手未进入原来的 29 人名单。第一列为官方名次，不计入群星预测。</p></div></div>
+    <div class="tablebox"><table id="added"></table></div></div>
   <div class="sectionbar"><div><h2>四组最难排的名次</h2><p>选择一组，查看两人的同站数据、获奖顺序和高压比赛。</p></div></div>
   <div id="cases"></div>
   <div class="sectionbar"><div><h2>靠近入围线的九位选手</h2><p>以下为对照人选，未给出正式名次。点击姓名可查看完整赛历。</p></div></div>
@@ -507,7 +580,7 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
  </section>
  <section id="tiers" hidden>
   <div class="sectionbar"><div><h2>奖项和数据都来自哪些赛事</h2><p>五档赛事互不重叠。横向看同一位选手，纵向比较同级别表现。</p></div>
-  <div class="tools"><label><input id="alsoBench" type="checkbox"> 包含九位候选</label><button data-tab="event">调整权重 →</button></div></div>
+  <div class="tools"><label><input id="alsoBench" type="checkbox"> 包含九位候选和揭榜补录</label><button data-tab="event">调整权重 →</button></div></div>
   <div class="inline" id="tmodes"><button data-tiermode="0">MVP 和 EVP</button><button data-tiermode="1">赛事 Rating</button><button data-tiermode="2">淘汰赛 Rating</button><button data-tiermode="3">荣誉参考分</button></div>
   <p class="hint" id="tierlegend"></p>
   <div class="tablebox"><table id="tiergrid"></table></div>
@@ -544,7 +617,7 @@ const game=id=>E.find(e=>e.id===id);
 const eventOf=(p,e)=>p.events.find(t=>t.id===e.id);
 const medalName=t=>!t?'未参赛':t.pos===1?'MVP':t.pos>1?'EVP '+(t.pos-1):'无奖';
 const name=p=>'<button class="bare" data-jump="'+p.ix+'">'+clean(p.name)+'</button>';
-const num=p=>p.rank?String(p.rank).padStart(2,'0'):'候选';
+const num=p=>p.officialRank?'补录':p.rank?String(p.rank).padStart(2,'0'):'候选';
 const title=p=>num(p)+'　'+p.name;
 const badge=e=>tag(e.tier,e.order<=3?'gold':e.order<10?'gr':'');
 const line=(l,v)=>'<div class="line"><span>'+l+'</span><b>'+v+'</b></div>';
@@ -570,9 +643,11 @@ function board(){
  const opponent=$('opp').value;
  $('scopeinfo').textContent=opponent?'只筛选对阵世界前 '+opponent+' 战队的图数和 Rating，其他列不变。':'图数和 Rating 统计全部对手，与视频口径一致。';
  const search=$('filter').value.trim().toLowerCase();
- for(const isBench of [false,true]){
-  const cols=isBench?[['ix','备选'],['name','选手'],['team','战队'],['maps','图数'],['r','全年 R'],['weight','分级 R≈'],['ap','淘汰赛≈'],['pm','淘汰图数'],['M','MVP'],['V','EVP'],['trophies','冠军'],['majorTitles','Major'],['credit','荣誉分']]:baseCols;
-  let list=P.filter(p=>Boolean(!p.rank)===isBench&&(!search||(p.name+' '+p.team+' '+p.full+' '+p.nat+(p.team==='NAVI'?' natus vincere':'')).toLowerCase().includes(search)));
+ $('newly').hidden=!P.some(p=>p.officialRank);
+ for(const tab of ['board','bench','added']){
+  const isBench=tab!=='board',supp=tab==='added';
+  const cols=isBench?[['ix',supp?'官方':'备选'],['name','选手'],['team','战队'],['maps','图数'],['r','全年 R'],['weight','分级 R≈'],['ap','淘汰赛≈'],['pm','淘汰图数'],['M','MVP'],['V','EVP'],['trophies','冠军'],['majorTitles','Major'],['credit','荣誉分']]:baseCols;
+  let list=P.filter(p=>Boolean(p.officialRank)===supp&&Boolean(!p.rank)===isBench&&(!search||(p.name+' '+p.team+' '+p.full+' '+p.nat+(p.team==='NAVI'?' natus vincere':'')).toLowerCase().includes(search)));
   const ratingLabel=opponent?'Top '+opponent+' R':'全年 R';
   if(opponent)list=list.map(p=>({...p,maps:p['n'+opponent],r:p['v'+opponent]}));
   let k=sort;
@@ -583,13 +658,13 @@ function board(){
    if(A==null)return 1;if(B==null)return -1;
    return direction*(typeof A==='string'?A.localeCompare(B):A-B)
   });
-  const tab=isBench?'bench':'board';
+  
   $(tab).innerHTML='<thead><tr>'+cols.map(([key,label])=>{
    const so=k===key&&key!=='ix';if(key==='r')label=ratingLabel;
    return '<th class="'+(['name','team'].includes(key)?'left':'')+'"'+(so?' aria-sort="'+(direction>0?'ascending':'descending')+'"':'')+'>'+(key==='ix'?label:'<button data-sort="'+key+'" class="'+(so?'current':'')+'">'+label+(so?(direction>0?' ↑':' ↓'):'')+'</button>')+'</th>';
   }).join('')+'</tr></thead><tbody>'+list.map(p=>'<tr class="jump '+(p.rank&&p.rank<4?'top':'')+'" data-jump="'+p.ix+'">'+cols.map(([k])=>{
    let val=p[k],cls='';
-   if(k==='rank'||k==='ix'){val=isBench?'·':num(p);cls='rk'}
+   if(k==='rank'||k==='ix'){val=supp?'#'+p.officialRank:isBench?'·':num(p);cls='rk'}
    else if(k==='name'){val=name(p);cls='left'}
    else if(k==='team'){val=clean(val);cls='left muted'}
    else if(k==='M'&&val>0){val=tag(val,'gold')}
@@ -635,14 +710,15 @@ function performances(p){
 }
 function profile(p){
  const stats=[['全年 R',f(p.r),p.maps+' 张地图'],['对前十',f(p.v10),p.n10+' 张地图'],['分级 R≈',f(p.weight),p.xm+' 张地图'],['淘汰赛≈',f(p.ap),p.pm+' 张地图'],['决赛≈',f(p.af),p.fm+' 张地图'],['荣誉分',f(p.credit),p.M+' MVP · '+p.V+' EVP']];
- const own=[['回合数',p.rounds.toLocaleString('en-US')],['净击杀',sign(p.kd,0)],['净击杀 / 24',sign(p.diff)],['每回合击杀 KPR',f(p.kpr)],['每回合死亡 DPR',f(p.dpr)],['每胜局击杀 KPRW',f(p.kprw)],['每回合伤害 ADR',f(p.adr,1)],['KAST',f(p.kast,1)+'%'],['回合影响 Swing',sign(p.swing)+'%'],['多杀回合',f(p.mk,1)+'%'],['首杀交锋参与',f(p.op,1)+'%'],['T / CT Rating',f(p.t)+' / '+f(p.ct)],['对前五 · '+p.n5+' 图',f(p.v5)],['对前二十 · '+p.n20+' 图',f(p.v20)],['科隆 / 新加坡',f(p.col)+' / '+f(p.sg)],['Elite+ · '+p.em+' 图',f(p.ae)],['Big+ · '+p.bm+' 图',f(p.ab)],['单站 R ≥ 1.10',p.st+' / '+p.events.length+' 站']];
+ const own=[['回合数',p.rounds.toLocaleString('en-US')],['净击杀',sign(p.kd,0)],['Major 冠军',p.majorTitles],['对前三十 · '+p.n30+' 图',f(p.v30)],['对前五十 · '+p.n50+' 图',f(p.v50)],['净击杀 / 24',sign(p.diff)],['每回合击杀 KPR',f(p.kpr)],['每回合死亡 DPR',f(p.dpr)],['每胜局击杀 KPRW',f(p.kprw)],['每回合伤害 ADR',f(p.adr,1)],['KAST',f(p.kast,1)+'%'],['回合影响 Swing',sign(p.swing)+'%'],['多杀回合',f(p.mk,1)+'%'],['首杀交锋参与',f(p.op,1)+'%'],['T / CT Rating',f(p.t)+' / '+f(p.ct)],['对前五 · '+p.n5+' 图',f(p.v5)],['对前二十 · '+p.n20+' 图',f(p.v20)],['科隆 / 新加坡',f(p.col)+' / '+f(p.sg)],['Elite+ · '+p.em+' 图',f(p.ae)],['Big+ · '+p.bm+' 图',f(p.ab)],['单站 R ≥ 1.10',p.st+' / '+p.events.length+' 站']];
  const pin=p.note[4]&&p.po.find(t=>t.id===p.note[4][0]&&t.i===p.note[4][1]);
  return '<article id="athlete'+p.ix+'"><div class="personhead"><div class="number">'+num(p)+'</div><div class="titleline"><h2>'+clean(p.name)+'　<span style="font-size:.62em;font-weight:500">'+clean(p.team)+'</span></h2><p class="sub">'+clean(p.full)+' · '+clean(p.nat)+'</p></div></div><div class="metrics">'+stats.map(([l,v,k])=>'<div><small>'+l+'</small><b>'+v+'</b><small>'+k+'</small></div>').join('')+'</div>'+
+ (window.attachReviewLink?.(p)||'')+
  (modified()?'<p class="warning">当前已调整权重，以下文字保留默认权重下的判断。</p>':'')+
  '<h3>'+clean(p.note[0])+'</h3><div class="reasons"><p>'+clean(p.note[1])+'</p><p>'+clean(p.note[2])+'</p></div>'+
  (pin?'<div class="callout"><strong>关键一战</strong>'+a(pin.link,game(pin.id).chinese+' · '+pin.phase+'　'+score(pin))+'<span>'+pin.k+' 杀 / '+pin.d+' 死　'+f(pin.adr,1)+' ADR</span><strong>Rating '+f(pin.r)+'</strong></div>':'')+
  '<h3>年度荣誉</h3>'+honors(p)+'<h3>全年数据与重要赛事</h3><div class="datapts">'+own.map(([l,v])=>'<div><span>'+l+'</span><b>'+v+'</b></div>').join('')+'</div><p class="hint">对手排名按比赛时计算。Elite+ 和 Big+ 分别含该档及以上所有授奖赛事，Rating 按地图数近似汇总。单站达标率只统计参加的授奖赛事。</p>'+
- '<div class="links">'+a(p.url,'全年统计 ↗')+a(p.esrc,'逐站原表 ↗')+a(p.msrc,'全年赛程 ↗')+'<button data-pair="'+p.ix+','+(p.ix===0?1:p.ix===19?20:p.ix-1)+'">与相邻人选对比</button></div>'+performances(p)+'</article>';
+ '<div class="links">'+a(p.url,'全年统计 ↗')+a(p.esrc,'逐站原表 ↗')+a(p.msrc,'全年赛程 ↗')+'<button data-pair="'+p.ix+','+(p.officialRank?p.officialRank-1:p.ix===0?1:p.ix===19?20:p.ix-1)+'">'+(p.officialRank?'与同名次预测选手对比':'与相邻人选对比')+'</button></div>'+performances(p)+'</article>';
 }
 function drawRead(){
  $('jump').value=ix;
@@ -668,7 +744,7 @@ function drawDuel(){
  const at=(lab,key,m)=>vals(lab,p=>p[key],(x,p)=>f(x)+' <span class="small">/ '+(typeof m==='function'?m(p):p[m])+' 图</span>');
  const pct=(l,k)=>vals(l,p=>p[k],n=>f(n,1)+'%');
  const arr1=[split('全年 · 2026'),at('Rating / 图数','r','maps'),short('ADR','adr',1),short('KPR','kpr'),short('DPR ↓','dpr',2,-1),pct('KAST','kast'),vals('回合影响',p=>p.swing,n=>sign(n)+'%'),pct('多杀回合','mk'),pct('首杀交锋参与','op'),short('T Rating','t'),short('CT Rating','ct'),split('对手排名 · 全年'),at('对前五','v5','n5'),at('对前十','v10','n10'),at('对前二十','v20','n20'),at('对前三十','v30','n30'),at('对前五十','v50','n50')];
- const arr2=[split('授奖赛事 · 仅 24 站'),at('参赛各站≈','ax','xm'),short('分级 R≈','weight'),at('Elite 及以上≈','ae','em'),at('Big 及以上≈','ab','bm'),short('科隆 Major','col'),short('新加坡 Major','sg'),vals('单站 ≥ 1.10',p=>p.st/p.events.length,(n,p)=>p.st+' / '+p.events.length+' 站'),split('淘汰赛及荣誉'),at('淘汰赛≈','ap','pm'),at('Elite+ 淘汰赛≈','ep',p=>sum(p.po,t=>game(t.id).order<10?t.m:0)),at('Major 淘汰赛≈','mp',p=>sum(p.po,t=>game(t.id).order<3?t.m:0)),at('决赛≈','af','fm'),short('冠军','trophies',0),short('MVP','M',0),short('EVP','V',0),short('荣誉分','credit')];
+ const arr2=[split('授奖赛事 · 仅 24 站'),at('参赛各站≈','ax','xm'),short('分级 R≈','weight'),at('Elite 及以上≈','ae','em'),at('Big 及以上≈','ab','bm'),short('科隆 Major','col'),short('新加坡 Major','sg'),vals('单站 ≥ 1.10',p=>p.st/p.events.length,(n,p)=>p.st+' / '+p.events.length+' 站'),split('淘汰赛及荣誉'),at('淘汰赛≈','ap','pm'),at('Elite+ 淘汰赛≈','ep',p=>sum(p.po,t=>game(t.id).order<10?t.m:0)),at('Major 淘汰赛≈','mp',p=>sum(p.po,t=>game(t.id).order<3?t.m:0)),at('决赛≈','af','fm'),short('冠军','trophies',0),short('Major 冠军','majorTitles',0),short('MVP','M',0),short('EVP','V',0),short('荣誉分','credit')];
  let da=0,db=0,no=0;
  const both=E.filter(e=>eventOf(A,e)&&eventOf(B,e)).map(e=>{
   let x=eventOf(A,e),y=eventOf(B,e),pa=x.pos||99,pb=y.pos||99;
@@ -742,7 +818,7 @@ function topSection(){
 }
 function show(id,scroll=true){
  active=id;
- if(scroll && (id==='official'||location.hash==='#official'))history.replaceState(null,'',id==='official'?'#official':location.pathname+location.search);
+ if(scroll && (id==='official'||location.hash==='#official'||location.hash.startsWith('#review-')))history.replaceState(null,'',id==='official'?'#official':location.pathname+location.search);
  $all('main section').forEach(s=>s.hidden=s.id!==id);
  $all('[data-nav]').forEach(b=>{b.classList.toggle('on',b.dataset.nav===id);b.setAttribute('aria-pressed',b.dataset.nav===id)});
  if(id==='rank')board();
@@ -829,7 +905,7 @@ function drawTiers(){
   const opacity=tierMode===3?Math.min(.30,t.total*.07):tierMode===0?0:Math.min(.30,Math.max(0,(t.rating-.99)*.68));
   return '<td '+(opacity&&k<5?'style="background-color:rgba(0,143,108,'+opacity+')"':'')+'><button class="bare" data-drill="'+p.ix+','+k+'" aria-label="'+p.name+' '+ts[k]+' 明细">'+code+'</button></td>'
  };
- $('tiergrid').innerHTML='<thead><tr>'+header.join('')+'</tr></thead><tbody>'+list.map(({p,c})=>'<tr><td><span class="muted" style="font-size:12px">'+(p.rank?num(p):'备')+'　</span>'+name(p)+'</td>'+c.map((t,k)=>cell(t,p,k)).join('')+'</tr>').join('')+'</tbody>';
+ $('tiergrid').innerHTML='<thead><tr>'+header.join('')+'</tr></thead><tbody>'+list.map(({p,c})=>'<tr><td><span class="muted" style="font-size:12px">'+(p.officialRank?'补':p.rank?num(p):'备')+'　</span>'+name(p)+'</td>'+c.map((t,k)=>cell(t,p,k)).join('')+'</tr>').join('')+'</tbody>';
  drawTierDetail()
 }
 function scenarioText(){
@@ -902,7 +978,7 @@ function buildPrint(){
   page(head,figs+paragraphs+key+awards+trophies,'2026 赛季　/　12 月 23 日',jump(1,'返回榜单')+a(p.url,'全年数据')+a(p.esrc,'逐站统计')+jump(26,'权重口径'));
  }
 
- const bench=P.slice(20).map(p=>'<div class="resv"><div><b>'+a(p.url,p.name)+'</b><small>'+p.team+'</small></div><div><p>'+p.note[3]+'</p><small>全年 '+f(p.r)+' / '+p.maps+' 图　　 对前十 '+f(p.v10)+' / '+p.n10+' 图　　 授奖站 '+p.xm+' 图</small></div></div>').join('');
+ const bench=P.slice(20,29).map(p=>'<div class="resv"><div><b>'+a(p.url,p.name)+'</b><small>'+p.team+'</small></div><div><p>'+p.note[3]+'</p><small>全年 '+f(p.r)+' / '+p.maps+' 图　　 对前十 '+f(p.v10)+' / '+p.n10+' 图　　 授奖站 '+p.xm+' 图</small></div></div>').join('');
  page(header('候选观察　/　入围线','九位可能改变榜单的人','以下是用于比较入围门槛的九位选手。排列顺序不代表第 21 至 29 名。'),bench+
  '<p class="pmini">样本大小会改变同一个数字的含义。例如 insani 全年打了 196 图，但仅 15 图来自 Big 及以上赛事。只看这 29 人的全年 Rating，他会排到第四。</p>','候选观察　/　2026',jump(1,'返回榜单')+a(src.year,'全年统计'));
  for(let part=0;part<2;part++){
@@ -924,7 +1000,7 @@ $('printall').onclick=()=>{buildPrint();window.print()}
 
 
 ;(()=>{
-  const initial={"year": 2026, "results": [{"rank": 20, "name": "dem0n", "source": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20"}]};
+  const initial={"year": 2026, "results": [{"rank": 20, "name": "dem0n", "source": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20", "review": {"headline": "全年 1.09，dem0n 靠什么挤进前 20？", "officialPlayoffs": 1.13, "why": ["dem0n 在新秀年帮 FUT 打进六项重要赛事的淘汰赛，靠两枚 EVP 险胜第 20 名的竞争。最关键的是电竞世界杯。这是全年分量第四重的赛事，他在淘汰赛打出队内最高的 1.21，拿到了 Elite 级 EVP。", "春季布加勒斯特的另一枚 EVP，再加上新加坡 Major、波尔图和亚特兰大三次 VP，让他除了世界杯的高峰，还有多站表现支撑。在新加坡，他离 EVP 只差一点。", "他的淘汰赛 Rating 为 1.13，并列第 13，生死战也有 1.11。对世界前三的 1.10 排在第 11。这样的硬仗表现帮他拿到最后一席，奖项数量则让他难以赶上前面 19 人。"], "compare": ["我们选 Magnojez 看中三点，全年 84.5 的 ADR、对前五 38 图的 1.10，以及 Thunderpick 唯一一枚 EVP。但在 Elite 及以上赛事，dem0n 打了 75 图，Magnojez 只打了 36 图。", "疏漏出在初筛。dem0n 没进当时考察的 29 人。沿用原权重回算，两人各有两枚 EVP，荣誉分几乎持平，dem0n 还以 0.87 略高于 Magnojez 的 0.86。我们也没给 VP 计分，低估了他的稳定性。", "下次选最后几席，应该把拿过 Elite 及以上 EVP 的选手都看一遍，再比硬仗表现。这里只对照两份榜单的第 20 名，HLTV 没说这两人是最后的直接竞争者。"], "vp": [110, 121, 117], "focus": "世界杯淘汰赛打出队内最高的 1.21，拿到全年分量第四重赛事的 EVP。", "context": "HLTV 的淘汰赛 Rating 为 1.13。群星预测按 11 个系列赛的 30 张地图加权估算为 1.14，两者统计范围有差别。"}, "player": {"name": "dem0n", "full": "Dmytro 'dem0n' Myroshnychenko", "nat": "Ukraine", "rank": null, "team": "FUT", "msrc": "https://www.hltv.org/stats/players/matches/20584/dem0n?csVersion=CS2&endDate=2026-12-31&startDate=2026-01-01", "url": "https://www.hltv.org/stats/players/20584/dem0n?csVersion=CS2&endDate=2026-12-31&startDate=2026-01-01", "esrc": "https://www.hltv.org/stats/players/events/20584/dem0n?csVersion=CS2&endDate=2026-12-31&startDate=2026-01-01", "nom": ["Support"], "maps": 173, "rounds": 3755, "kd": 145, "diff": 0.93, "swing": 0.38, "eco": 2.29, "kpr": 0.69, "dpr": 0.65, "kprw": 0.94, "mk": 17.4, "op": 17.2, "r": 1.09, "adr": 74, "kast": 72.3, "t": 1.12, "ct": 1.07, "v5": 1.07, "n5": 49, "v10": 1.04, "n10": 76, "v20": 1.06, "n20": 128, "v30": 1.08, "n30": 146, "v50": 1.1, "n50": 166, "posrate": 59.5, "col": 0.98, "sg": 1.19, "wt": 1.1035647993590167, "wp": 0.8695999999999999, "st": 7, "ap": 1.142, "af": 1.31, "am": 1.0621739130434782, "ae": 1.087333333333333, "ab": 1.102857142857143, "ax": 1.1099999999999999, "mp": 1.06, "ep": 1.1935714285714287, "pm": 30, "fm": 8, "em": 75, "bm": 105, "xm": 120, "awards": [104, 114], "mvp": [], "evp": [104, 114], "wins": [114], "sec": [104], "other": [], "note": [], "events": [{"id": 110, "team": "FUT", "place": "5–8 名", "m": 9, "k": 0.78, "d": 0.62, "diff": 28, "r": 1.19, "pos": 0, "grade": 0}, {"id": 126, "team": "FUT", "place": "7–8 名", "m": 6, "k": 0.62, "d": 0.73, "diff": -15, "r": 0.94, "pos": 0, "grade": 0}, {"id": 124, "team": "FUT", "place": "5–8 名", "m": 9, "k": 0.78, "d": 0.62, "diff": 31, "r": 1.23, "pos": 0, "grade": 0}, {"id": 121, "team": "FUT", "place": "7–8 名", "m": 9, "k": 0.78, "d": 0.61, "diff": 31, "r": 1.3, "pos": 0, "grade": 0}, {"id": 104, "team": "FUT", "place": "亚军", "m": 16, "k": 0.75, "d": 0.66, "diff": 32, "r": 1.17, "pos": 6, "grade": 0.42}, {"id": 118, "team": "FUT", "place": "9–11 名", "m": 14, "k": 0.65, "d": 0.7, "diff": -12, "r": 0.98, "pos": 0, "grade": 0}, {"id": 117, "team": "FUT", "place": "9–12 名", "m": 7, "k": 0.74, "d": 0.61, "diff": 21, "r": 1.25, "pos": 0, "grade": 0}, {"id": 116, "team": "FUT", "place": "7–8 名", "m": 5, "k": 0.68, "d": 0.68, "diff": 0, "r": 1.14, "pos": 0, "grade": 0}, {"id": 114, "team": "FUT", "place": "冠军", "m": 15, "k": 0.68, "d": 0.57, "diff": 35, "r": 1.16, "pos": 4, "grade": 0.5}, {"id": 113, "team": "FUT", "place": "4 名", "m": 9, "k": 0.65, "d": 0.72, "diff": -14, "r": 0.97, "pos": 0, "grade": 0}, {"id": 96, "team": "FUT", "place": "9–11 名", "m": 13, "k": 0.62, "d": 0.69, "diff": -23, "r": 0.98, "pos": 0, "grade": 0}, {"id": 111, "team": "FUT", "place": "9–12 名", "m": 8, "k": 0.65, "d": 0.7, "diff": -7, "r": 1.04, "pos": 0, "grade": 0}], "po": [{"id": 110, "i": 6, "date": "2026-12-10", "m": 2, "n": 47, "k": 36, "d": 30, "r": 1.06, "sw": -1.29, "adr": 62.1, "kast": 78.7, "phase": "八强", "a": "FUT", "b": "NAVI", "s": 0, "l": 2, "link": "https://www.hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-major-singapore-2026"}, {"id": 104, "i": 0, "date": "2026-08-23", "m": 4, "n": 100, "k": 77, "d": 66, "r": 1.2, "sw": 0.86, "adr": 80.9, "kast": 78, "phase": "决赛", "a": "FUT", "b": "Spirit", "s": 1, "l": 3, "link": "https://www.hltv.org/matches/2396614/fut-vs-spirit-esports-world-cup-2026"}, {"id": 104, "i": 3, "date": "2026-08-22", "m": 3, "n": 72, "k": 50, "d": 46, "r": 1.12, "sw": 0.56, "adr": 81.5, "kast": 76.4, "phase": "半决赛", "a": "FURIA", "b": "FUT", "s": 1, "l": 2, "link": "https://www.hltv.org/matches/2396611/furia-vs-fut-esports-world-cup-2026"}, {"id": 104, "i": 6, "date": "2026-08-21", "m": 2, "n": 47, "k": 34, "d": 31, "r": 1.13, "sw": -0.94, "adr": 70, "kast": 80.9, "phase": "八强", "a": "FUT", "b": "MOUZ", "s": 2, "l": 0, "link": "https://www.hltv.org/matches/2396608/fut-vs-mouz-esports-world-cup-2026"}, {"id": 104, "i": 14, "date": "2026-08-19", "m": 3, "n": 63, "k": 57, "d": 42, "r": 1.39, "sw": 2.89, "adr": 81.9, "kast": 81, "phase": "十六强", "a": "FUT", "b": "magic", "s": 2, "l": 1, "link": "https://www.hltv.org/matches/2396601/fut-vs-magic-esports-world-cup-2026"}, {"id": 124, "i": 7, "date": "2026-10-29", "m": 2, "n": 46, "k": 27, "d": 30, "r": 0.87, "sw": -2.04, "adr": 64.3, "kast": 63, "phase": "八强", "a": "FUT", "b": "Nemiga", "s": 0, "l": 2, "link": "https://www.hltv.org/matches/2399752/fut-vs-nemiga-pgl-masters-bucharest-2026"}, {"id": 113, "i": 3, "date": "2026-03-14", "m": 3, "n": 62, "k": 42, "d": 49, "r": 0.89, "sw": -2.76, "adr": 72.6, "kast": 66.1, "phase": "半决赛", "a": "NAVI", "b": "FUT", "s": 2, "l": 1, "link": "https://www.hltv.org/matches/2391139/natus-vincere-vs-fut-esl-pro-league-season-23-finals"}, {"id": 113, "i": 5, "date": "2026-03-13", "m": 3, "n": 71, "k": 45, "d": 51, "r": 1.02, "sw": 0.34, "adr": 70.4, "kast": 73.2, "phase": "八强", "a": "MOUZ", "b": "FUT", "s": 1, "l": 2, "link": "https://www.hltv.org/matches/2391136/mouz-vs-fut-esl-pro-league-season-23-finals"}, {"id": 114, "i": 0, "date": "2026-04-11", "m": 4, "n": 82, "k": 70, "d": 47, "r": 1.42, "sw": 3.95, "adr": 86.1, "kast": 79.3, "phase": "决赛", "a": "Astralis", "b": "FUT", "s": 1, "l": 3, "link": "https://www.hltv.org/matches/2393046/astralis-vs-fut-pgl-bucharest-2026"}, {"id": 114, "i": 2, "date": "2026-04-10", "m": 2, "n": 53, "k": 45, "d": 34, "r": 1.27, "sw": 0.89, "adr": 83.6, "kast": 75.5, "phase": "半决赛", "a": "FUT", "b": "The MongolZ", "s": 2, "l": 0, "link": "https://www.hltv.org/matches/2393044/fut-vs-the-mongolz-pgl-bucharest-2026"}, {"id": 114, "i": 5, "date": "2026-04-09", "m": 2, "n": 53, "k": 27, "d": 34, "r": 0.93, "sw": -0.83, "adr": 57.3, "kast": 73.6, "phase": "八强", "a": "FUT", "b": "B8", "s": 2, "l": 0, "link": "https://www.hltv.org/matches/2393041/fut-vs-b8-pgl-bucharest-2026"}], "off": [{"name": "PGL Major Singapore 2026 Stage 2", "m": 4, "team": "FUT", "place": "1–2 名", "r": 1.43}, {"name": "BLAST Bounty 2026 Season 2", "m": 5, "team": "FUT", "place": "9–16 名", "r": 1.01}, {"name": "IEM Cologne Major 2026 Stage 2", "m": 5, "team": "FUT", "place": "1–2 名", "r": 1.25}, {"name": "ESL Pro League Season 23 Stage 2", "m": 12, "team": "FUT", "place": "6–8 名", "r": 0.97}, {"name": "ESL Pro League Season 23 Stage 1", "m": 8, "team": "FUT", "place": "1–2 名", "r": 0.97}, {"name": "IEM Kraków 2026 Stage 1", "m": 7, "team": "FUT", "place": "5–8 名", "r": 1.14}, {"name": "IEM Rio 2026 Closed Qualifier", "m": 7, "team": "FUT", "place": "9–12 名", "r": 1.11}, {"name": "BLAST Bounty 2026 Season 1", "m": 5, "team": "FUT", "place": "9–16 名", "r": 1}]}}]};
   const picks=P.filter(p=>p.rank>=1&&p.rank<=20).sort((a,b)=>a.rank-b.rank);
   const norm=s=>s.trim().normalize('NFKC').toLowerCase();
   const pickByName=new Map(picks.map(p=>[norm(p.name),p]));
@@ -933,6 +1009,107 @@ $('printall').onclick=()=>{buildPrint();window.print()}
   let current=[],mode='all',loading=false,checked=0;
   const article=r=>a(r.source,clean(r.name));
   const tagRank=n=>String(n).padStart(2,'0');
+  const basePlayers=P.slice(0,29);
+  const safeLink=/^https:\/\/www\.hltv\.org\/(stats\/players\/|matches\/)\S+$/;
+  let chosenReview=0;
+  function usableProfile(row){
+    const x=row.player;
+    if(!x||x.name!==row.name||typeof x.team!=='string'||!x.team||x.rank!=null)return false;
+    if(![x.url,x.esrc,x.msrc].every(h=>typeof h==='string'&&safeLink.test(h)))return false;
+    if(!['mvp','evp','wins','sec','events','off','po','nom','other'].every(k=>Array.isArray(x[k])))return false;
+    if(!['maps','rounds','r','kd','adr','kast','kpr','dpr','n20','n10','n5'].every(k=>Number.isFinite(x[k]))||x.maps<=0||x.rounds<=0)return false;
+    if(![...x.mvp,...x.evp,...x.wins,...x.sec].every(id=>game(id)))return false;
+    if(!x.events.every(t=>t&&game(t.id)&&Number.isInteger(t.m)&&Number.isFinite(t.r)&&Number.isFinite(t.grade)))return false;
+    if(!x.off.every(t=>t&&Number.isInteger(t.m))||sum([...x.events,...x.off],t=>t.m)!==x.maps)return false;
+    if(!x.po.every(t=>t&&game(t.id)&&safeLink.test(t.link)&&Number.isInteger(t.m)))return false;
+    return !/[<>]/.test(JSON.stringify(x));
+  }
+  function reviewed(r){
+    const v=r?.review;
+    return v&&typeof v.headline==='string'&&[v.why,v.compare].every(t=>Array.isArray(t)&&t.length&&t.every(s=>typeof s==='string'&&s.trim()));
+  }
+  function loadProfiles(){
+    const selected=['jump','first','second'].map(k=>P[+$(k).value]?.name);
+    const supp=[];
+    for (const r of [...current].reverse()){
+      if(basePlayers.some(p=>norm(p.name)===norm(r.name))||!usableProfile(r))continue;
+      const v=reviewed(r)?r.review:{};
+      const supplement={...r.player,rank:null,officialRank:r.rank,ix:basePlayers.length+supp.length};
+      supplement.note=[v.headline||'揭榜后补录',v.focus||v.why?.[0]||'详见 HLTV 评选原文。',v.context||v.compare?.[0]||'此选手未进入原预测名单。',v.focus||v.headline||'揭榜后补录'];
+      supp.push(supplement);
+    }
+    P.splice(basePlayers.length,P.length-basePlayers.length,...supp);
+    recalc();
+    for(const [i,k] of ['jump','first','second'].entries()){
+      $(k).innerHTML=names();
+      $(k).value=String(P.find(p=>p.name===selected[i])?.ix??(k==='second'?1:0))
+    }
+    ix=+$('jump').value;
+    if(active==='rank')board();
+    if(active==='read')drawRead();
+    if(active==='duel')drawDuel();
+    if(active==='tiers'){drilled=null;drawTiers()}
+  }
+  function statsBand(p,rv){
+    const majors=p.wins.filter(i=>game(i).tier==='Major').length;
+    const cells=[['全年图数',p.maps],['全年 Rating',f(p.r)],['MVP',p.mvp.length],['EVP',p.evp.length],['冠军',p.wins.length],['Major 冠军',majors],['对前十',f(p.v10)],Number.isFinite(rv?.officialPlayoffs)?['官方淘汰赛',f(rv.officialPlayoffs)]:['对前五',f(p.v5)]];
+    return '<div class="rvMetrics">'+cells.map(([k,v],i)=>'<div><small>'+k+'</small><b class="'+(i===1?'focusR':'')+'">'+v+'</b></div>').join('')+'</div>';
+  }
+  function drawStory(){
+    const r=current.find(x=>x.rank===chosenReview)||current[0];
+    const p=P.find(t=>norm(t.name)===norm(r.name));
+    const pred=picks[r.rank-1];
+    const rv=reviewed(r)?r.review:null;
+    const label=p?.rank?'群星 #'+p.rank:p&&!p.officialRank?'群星候选 · 未入前 20':'群星漏选';
+    const nav='<div class="reviewNav"><label for="storyPicker">揭榜复盘</label><select id="storyPicker">'+current.map(x=>'<option value="'+x.rank+'" '+(x.rank===r.rank?'selected':'')+'>#'+x.rank+' '+clean(x.name)+'</option>').join('')+'</select></div>';
+    const head='<div class="reviewHead"><div class="reviewTeam"><span class="rankmark">#'+r.rank+'</span><h3>'+clean(r.name)+'</h3><small>'+(p?clean(p.team)+'　·　':'')+label+'</small></div>'+nav+'</div>';
+    const words=arr=>arr.map(line=>'<p>'+clean(line)+'</p>').join('');
+    const original=p&&p.rank?p:pred;
+    const story=rv?'<h3>'+clean(rv.headline)+'</h3><div class="rvCols"><div><h4>HLTV 入选理由 · 中文编译 '+a(r.source,'原文 ↗')+'</h4>'+words(rv.why)+'</div><div><h4>群星复盘</h4>'+words(rv.compare)+'</div></div>':
+     '<div class="pendingReview">已收到官方揭榜结果，中文复盘待核对。'+a(r.source,'阅读 HLTV 原文 ↗')+'</div>';
+    const lines=[];
+    if(p){
+      for(const [label,ids] of [['MVP',p.mvp],['EVP',p.evp],['冠军',p.wins],['亚军',p.sec]]){
+        if(!ids.length)continue;
+        const badgeLinks=ids.map(id=>{
+          const e=game(id),rank=label==='EVP'?e.ord.indexOf(p.name):0;
+          return a(['MVP','EVP'].includes(label)?e.news:e.final,clean(e.short)+(rank>0?' · 第 '+rank+' 顺位':''))
+        });
+        lines.push('<div><b>'+label+'</b>　'+badgeLinks.join('、')+'</div>')
+      }
+    }
+    const vp=Array.isArray(rv?.vp)?rv.vp.map(id=>game(id)).filter(Boolean):[];
+    const notes=vp.length?'<p class="vpNote">HLTV 还提到 '+vp.map(e=>a(e.link,clean(e.chinese))).join('、')+' 的 VP 表现。VP 与 EVP 分开统计，原荣誉分只计算 MVP 和 EVP。</p>':'';
+    const actions=(p?'<button data-jump="'+p.ix+'">全年数据与荣誉</button>':'')+
+      (p&&p!==pred?'<button data-pair="'+p.ix+','+pred.ix+'">对比 '+clean(pred.name)+'</button>':'')+
+      '<button data-jump="'+original.ix+'">看原预测 #'+original.rank+' '+clean(original.name)+'</button>'+
+      (p?a(p.url,'HLTV 全年统计 ↗'):'');
+    const note=p?'<p class="rvDetailsNote">全年统计全部对手。冠军和个人奖统计 24 站。'+(Number.isFinite(rv?.officialPlayoffs)?'HLTV 淘汰赛 '+f(rv.officialPlayoffs)+'，群星按 '+p.pm+' 图估算约 '+f(p.ap)+'，两者口径有别。':'')+'</p>':'';
+    $('reviewPanel').innerHTML=head+(p?statsBand(p,rv):'')+'<div class="rvStory">'+story+
+      (lines.length?'<div class="reviewLinks">'+lines.join('')+'</div>':'')+notes+
+      '<div class="reviewActions">'+actions+'</div>'+note+'</div>';
+    $('storyPicker').onchange=e=>focusReview(+e.target.value);
+  }
+  function focusReview(rank,scroll=true){
+    if(!current.some(r=>r.rank===rank))return;
+    chosenReview=rank;
+    if(active!=='official')show('official',false);
+    drawStory();
+    if(scroll){
+      history.replaceState(null,'','#review-'+rank);
+      $('reviewPanel').scrollIntoView({block:'start'});
+    }
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-review]');
+    if(!b)return;
+    e.preventDefault();
+    focusReview(Number(b.dataset.review));
+  });
+  window.attachReviewLink=p=>{
+    const r=current.find(x=>norm(p.name)===norm(x.name));
+    return r?'<div class="reviewProfile"><button data-review="'+r.rank+'">官方 #'+r.rank+' · '+(reviewed(r)?'中文理由与群星复盘':'查看揭榜')+' →</button>'+(p.officialRank?'<span class="small">揭榜后补录，不计入原预测</span>':'')+'</div>':''
+  };
   function validate(doc){
     if(doc?.year!==2026||!Array.isArray(doc.results)||!doc.results.length||doc.results.length>20)return false;
     const numbers=new Set(),names=new Set();
@@ -945,11 +1122,19 @@ $('printall').onclick=()=>{buildPrint();window.print()}
   }
   function accept(doc){
     if(!validate(doc)||doc.results.length<current.length)return false;
-    const rows=doc.results.slice().sort((x,y)=>x.rank-y.rank);
+    const rows=doc.results.map(r=>{
+      const prior=current.find(y=>y.rank===r.rank&&y.name===r.name&&y.source===r.source);
+      if(!prior)return r;
+      return {...r,review:reviewed(r)?r.review:prior.review,player:r.player??prior.player};
+    }).sort((x,y)=>x.rank-y.rank);
     if(current.some(x=>!rows.some(y=>x.rank===y.rank)))return false;
     if(JSON.stringify(rows)!==JSON.stringify(current)){
       current=rows;
+      loadProfiles();
       draw();
+      const desired=Number(location.hash.match(/^#review-(\d{1,2})$/)?.[1]);
+      if(!chosenReview&&current.some(x=>x.rank===desired))chosenReview=desired;
+      drawStory();
     }
     return true;
   }
@@ -994,7 +1179,7 @@ $('printall').onclick=()=>{buildPrint();window.print()}
       const extra=status==='near'?'<small>原预测 #'+pr.rank+'</small>':'';
       const desc=correctRank&&correctRank!==rank?'<small>官方 #'+correctRank+'</small>':done&&!correctRank?'<small>未入选</small>':'';
       return '<tr class="'+(x?'resolved':'unrevealed')+'"><td>'+tagRank(rank)+'</td><td>'+
-       (x?article(x):announced(rank))+'</td><td>'+name(pred)+desc+'</td><td>'+
+       (x?article(x)+'<a class="reviewGo" href="#review-'+rank+'" data-review="'+rank+'">'+(reviewed(x)?'中文复盘':'看详情')+'</a>':announced(rank))+'</td><td>'+name(pred)+desc+'</td><td>'+
        (x?'<span class="hit '+status+'">'+result+'</span>'+extra:result)+'</td></tr>';
     }).join('')||'<tr class="blank"><td colspan="4">已揭晓的名次中暂无这类结果</td></tr>';
     $('revealCount').textContent=mode==='all'?'已揭晓 '+n+' 席':'筛选结果 '+count+' 席';
@@ -1028,7 +1213,11 @@ $('printall').onclick=()=>{buildPrint();window.print()}
   }
   accept(initial);
   try{accept(JSON.parse(localStorage.getItem(cacheKey)))}catch{}
-  const openHash=()=>{if(location.hash==='#official'){show('official',false);window.scrollTo(0,0)}};
+  const openHash=()=>{
+    const target=location.hash.match(/^#review-(\d{1,2})$/);
+    if(target){show('official',false);focusReview(Number(target[1]),false);$('reviewPanel').scrollIntoView({block:'start'})}
+    else if(location.hash==='#official'){show('official',false);window.scrollTo(0,0)}
+  };
   window.addEventListener('hashchange',openHash);
   openHash();
   document.addEventListener('visibilitychange',sync);

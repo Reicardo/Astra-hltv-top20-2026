@@ -2,6 +2,8 @@
 
 [**官方排名 vs 群星预测 →**](https://reicardo.github.io/Astra-hltv-top20-2026/#official) · [打开原预测榜单](https://reicardo.github.io/Astra-hltv-top20-2026/)
 
+进入「官方对照」切换已揭榜的选手，查看入选理由的中文编译、原文与群星复盘。[第 20 名 dem0n 的复盘](https://reicardo.github.io/Astra-hltv-top20-2026/#review-20)包含全年数据、两次 EVP、春季布加勒斯特冠军和世界杯亚军。名单外的选手在「揭榜后补录」单列，可在「选手对比」与原预测人选逐项比较。
+
 按 [HLTV 揭榜日历](https://www.hltv.org/news/46291/top-20-players-of-2026-introduction) 和单人揭榜文章更新[官方结果](official.json)。名次命中要求选手和位置都相同。入围命中统计进入预测前 20 的官方上榜选手，包含名次命中的人。两项分母都只计算已揭晓人数。候补名单不计分，未揭晓的名次不判错。
 
 视频配套数据，采集于 2026 年 12 月 23 日。名次和数值权重由群星预测独立设定，HLTV 官方结果以其公布的榜单为准。

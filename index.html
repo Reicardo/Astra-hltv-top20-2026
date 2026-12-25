@@ -503,7 +503,8 @@ footer{border-top:1px solid #ccdbe2;padding:21px 0 35px;color:var(--f);font-size
 .skitLines span{text-wrap:balance}
 .skitLines p:last-child{font-size:17px;color:#30281e;font-weight:700}
 .skitLines b{font-size:13px;line-height:1.7;letter-spacing:.08em;border-radius:4px;padding:0 7px;color:#543878;background:#ebdff9}
-.skitLines p:last-child b{background:#ffe1ab;color:#824006}
+.skitLines .host{background:#ffe1ab;color:#824006}
+.skitLines.interview b{min-width:4.2em;text-align:center;letter-spacing:0}
 .skitSeal{display:inline-block;justify-self:end;align-self:center;transform:rotate(-8deg);border:2px solid;border-radius:6px;outline:1px solid;outline-offset:-5px;font-size:18px;font-weight:900;letter-spacing:.08em;line-height:1.45;padding:6px 12px;color:#b34b28;white-space:nowrap}
 .skit[data-outcome=exact] .skitSeal{color:#00735d}
 .skit[data-outcome=near] .skitSeal{color:#366b8b}
@@ -1132,10 +1133,20 @@ $('printall').onclick=()=>{buildPrint();window.print()}
       else if(score===1)line='猜中那位的片段剪出来，另外两段先别播。';
       else line='豆龙，把计分板关一下。爸妈要聊聊评选标准了。';
     }
+    const interview=r.rank===19&&outcome==='exact';
+    const dialogue=interview?[
+      ['Astra','那当然，白龙娘的 CS 理解岂是浪得虚名的。(￣▽￣)'],
+      ['豆龙','妈，咱们才猜中一个。'],
+      ['Astra','把统计时间范围改成最近一天。'],
+      ['豆龙','……精准命中率 100%。'],
+      ['Astra','这就对了。']
+    ]:[['豆龙',report],['爸妈',line]];
+    const lines=dialogue.map(([speaker,speech])=>
+      '<p><b'+(speaker==='豆龙'?'':' class="host"')+'>'+clean(speaker)+'</b><span>'+clean(speech)+'</span></p>').join('');
     return '<aside class="skit" data-outcome="'+outcome+'" aria-label="嘴硬小剧场">'+
       '<div class="skitTitle"><a class="skitPortrait" href="assets/doulong.webp" target="_blank" rel="noopener noreferrer" title="查看豆龙大图" aria-label="查看豆龙大图（新窗口）"><img src="assets/doulong.webp" width="1254" height="1254" alt="戴着紫色电竞耳麦的小白龙豆龙"></a>'+
       '<div><h4>嘴硬小剧场</h4><small>第 '+tagRank(21-r.rank)+' 集 · '+title+'</small></div></div>'+
-      '<div class="skitLines"><p><b>豆龙</b><span>'+clean(report)+'</span></p><p><b>爸妈</b><span>'+clean(line)+'</span></p></div>'+
+      '<div class="skitLines'+(interview?' interview':'')+'">'+lines+'</div>'+
       '<span class="skitSeal" aria-hidden="true">'+verdict+'</span></aside>';
   }
   function drawStory(){

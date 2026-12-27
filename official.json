@@ -578,6 +578,11 @@
         "focus": "对前五 1.15、对前十 1.16，加上 27 张淘汰赛 1.30；真正限制名次的是 Big 与 Elite 关键比赛样本太少。",
         "context": "HLTV 官方淘汰赛 Rating 为 1.30；群星按同为 27 张地图的底表估算约 1.31，数值接近，但具体统计筛选仍分别保留。"
       }
+    },
+    {
+      "rank": 16,
+      "name": "Wicadia",
+      "source": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16"
     }
   ]
 }

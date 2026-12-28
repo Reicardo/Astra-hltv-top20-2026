@@ -582,7 +582,23 @@
     {
       "rank": 16,
       "name": "Wicadia",
-      "source": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16"
+      "source": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
+      "review": {
+        "headline": "三枚 Elite EVP 拉开分界，Wicadia 为何首次上榜就是第 16？",
+        "officialPlayoffs": 1.1,
+        "why": [
+          "Wicadia 首次进入年度前二十，最关键的分界线是三枚 Elite 级 EVP：IEM 科隆 Major、ESL Pro League S24 和 BLAST Open Rotterdam。第 17 至 20 名的四位选手都只有一枚该档赛事奖项；再加上 EPL S23 的第四枚 EVP，他凭获奖层级和数量升到第 16。",
+          "他的深轮次表现也提供了支撑：官方给出的淘汰赛大场 Rating 为 1.10，场馆赛为 1.12；赢下回合时每回合击杀为 1.06。Wicadia 对 Aurora 队友的平均 Rating 优势达到 +0.11，在前二十中排第九，显示了他对战队输出的重要性。",
+          "限制来自强队对局和峰值高度。面对世界前十时他只有 1.02，虽然对前五为 1.07，但对第六至第十名队伍只有 0.96；同时缺少足够高的单站巅峰，多数 EVP 在各站获奖名单中的位置偏后，因此没能继续向前。"
+        ],
+        "compare": [
+          "群星把 Wicadia 预测在第 18，官方给出第 16，低估了两位。双方都抓到了四枚 EVP，其中科隆、EPL S24 和鹿特丹来自最高三档里的 Elite 级赛事；群星原评语也把“三枚最高三档 EVP”列为他的主要入选依据。",
+          "群星底表记录他对前十 90 图为 1.02，并按 47 张淘汰赛地图估算 Rating 约为 1.11；官方同样给出对前十 1.02，但淘汰赛数字是“大场”口径的 1.10，另有场馆赛 1.12。两套淘汰赛统计范围不同，只能说明方向一致，不能视为同一个数值。",
+          "群星原预测第 16 是 makazze，依据是 EPL S23 MVP、新加坡 Major EVP 等更高的加权荣誉分；而官方在这一席更看重 Wicadia 的三枚 Elite EVP 所形成的档位分界，以及淘汰赛和场馆赛稳定性。HLTV 尚未公布 makazze 的最终位置，也没有把两人作为直接对手比较，因此这里只解释群星排序为何不同。"
+        ],
+        "focus": "三枚 Elite 级 EVP 加上一枚 EPL S23 EVP，使他与第 17 至 20 名形成清晰的奖项档位差。",
+        "context": "官方淘汰赛大场 Rating 为 1.10；群星按 47 张地图估算约 1.11，两者统计范围不同。"
+      }
     }
   ]
 }

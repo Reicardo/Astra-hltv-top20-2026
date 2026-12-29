@@ -603,7 +603,23 @@
     {
       "rank": 15,
       "name": "NiKo",
-      "source": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
+      "source": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+      "review": {
+        "headline": "Major 冠军峰值托住 NiKo，但全年波动让他止步第 15",
+        "officialPlayoffs": 1.08,
+        "why": [
+          "NiKo 第 11 次连续进入年度前二十，靠的是一份整体扎实、由 Major 峰值点亮的履历：科隆 Major 夺冠并拿到 EVP，BLAST Bounty S1 MVP，另有 PGL 克卢日 EVP；官方认为这套奖项组合足以在中段竞争中胜出。",
+          "科隆是决定性高峰。NiKo 在半决赛对 Spirit 打出 1.27，决赛三图 52 杀 32 死、Rating 1.52，为全场最高，最终以 1.25 的赛事 Rating 位列该 Major 第三。除此之外，他在 Super-Elite+ 赛事 1.14、Elite+ 和 Big+ 都是 1.11，淘汰赛和大场均为 1.08，说明并非只靠一场决赛。",
+          "限制在于缺少持续的突出表现：对世界前五只有 1.03、对前十 1.07；全年约五站达到 EVP 竞争或更高水平，在前二十中偏少。下半年北京、BLAST Rivals 和新加坡 Major 阶段连续低迷，官方认为除 Major 峰值外，他很少真正从人群中脱颖而出。"
+        ],
+        "compare": [
+          "群星把 NiKo 预测在第 14，官方为第 15，选手判断正确但名次高估一位。双方都把科隆 Major 冠军、决赛 1.52、克卢日 EVP 和 Bounty S1 MVP 视为核心依据，也都记录他全年对前十为 1.07。",
+          "群星原评语强调科隆半决赛 1.27、决赛全场最高，以及 Major 冠军对长期履历的意义；同时已提醒 Bounty S1 MVP 分量偏低、阿斯塔纳和 CAC 决赛表现较差。官方进一步把限制概括为五站左右 EVP 级表现偏少，以及年末三站 Rating 约 1.04、1.03、0.96 的连续下滑。",
+          "群星原预测第 15 是 latto，官方最终为 NiKo 第 15、latto 第 17；这只能说明群星的相邻排序与官方不同。HLTV 没有在文章中把 NiKo 与 latto 做直接比较，因此不把这写成官方的一对一结论。"
+        ],
+        "focus": "科隆 Major 决赛 1.52 并夺冠，是 NiKo 获得第 15 名的决定性峰值。",
+        "context": "HLTV 官方给出的淘汰赛与大场 Rating 均为 1.08；群星底表估算淘汰赛为约 1.11（57 张地图），统计范围不同。"
+      }
     }
   ]
 }

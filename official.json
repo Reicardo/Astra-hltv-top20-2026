@@ -624,7 +624,23 @@
     {
       "rank": 14,
       "name": "HeavyGod",
-      "source": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14"
+      "source": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+      "review": {
+        "headline": "双 Major EVP 托住 HeavyGod，但淘汰赛样本让他止步第 14",
+        "officialPlayoffs": 1.06,
+        "why": [
+          "HeavyGod 首次进入年度前二十，八站达到 EVP 级或接近 EVP 的表现凸显了他的平均水准；14 站中只有一站略低于标准，说明他的下限很高。两届 Major 都拿到 EVP，另有 FISSURE Playground 3 的 Medium 级奖项，构成了最有分量的峰值。",
+          "他面对强队也保持输出：对世界前五 Rating 1.09、对前十 1.10；在 Big+、Elite+、Super-Elite+ 和 Major 赛事中分别达到 1.15、1.16、1.22 和 1.25，说明高等级赛事里的基础质量足以超过部分排在他前面的选手。",
+          "限制来自淘汰赛转化。上述亮眼数字大多来自小组赛；G2 少数进入淘汰赛时，他在 27 张图中的 Rating 只有 1.06，是前二十中质量和样本量都并列第二低。相应地，他在 Big 级赛事只有两枚奖项，尽管两枚都来自 Major，缺少更多大赛争冠深轮次。"
+        ],
+        "compare": [
+          "群星把 HeavyGod 预测在第 12，官方给出第 14，整体高估两位。双方都把科隆和新加坡两枚 Major EVP视为核心，群星还记录两站 Rating 约 1.26 和 1.23，并认为 95 张 Elite 及以上地图约 1.16，说明对他的高等级基础能力判断一致。",
+          "偏差主要来自淘汰赛权重。群星原评语已注意到全年 229 图中只有 33 图来自这 24 站淘汰赛、缺少大赛决赛，但仍认为双 Major EVP 足以把他挤进前十二；官方给出更低的淘汰赛 1.06，并强调这些高分大多来自小组赛，因此对深轮次不足折价更重。",
+          "群星原预测第 14 是 NiKo，官方最终为 NiKo 第 15、HeavyGod 第 14。HLTV 只解释 HeavyGod 自身的奖项、强队与淘汰赛表现，没有把他和 NiKo 做直接对比；这里仅记录榜单顺序变化，不编造官方一对一判断。"
+        ],
+        "focus": "两届 Major EVP 加上八站 EVP 级或接近 EVP 的表现，构成 HeavyGod 首次入榜的核心。",
+        "context": "HLTV 官方淘汰赛 Rating 为 1.06；群星底表按 33 张淘汰赛地图估算约 1.07，统计范围不同。"
+      }
     }
   ]
 }

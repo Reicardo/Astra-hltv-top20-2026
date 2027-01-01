@@ -666,7 +666,23 @@
     {
       "rank": 12,
       "name": "Spinx",
-      "source": "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12"
+      "source": "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12",
+      "review": {
+        "headline": "一枚 MVP 加四枚 EVP，Spinx 为何升至第 12",
+        "officialPlayoffs": 1.05,
+        "why": [
+          "Spinx 连续第五年进入年度前二十。2026 年的突出履历包括 BLAST Bounty S2 生涯首枚 MVP，以及 IEM Kraków、BLAST Open Porto、ESL Pro League S24 和 IEM Beijing 的四枚 EVP；PGL Major Singapore 与 PGL Masters Bucharest 还两次接近获奖。",
+          "五次获奖本身足以支撑接近前十的讨论，其中四次来自高端 Big 赛事、三次来自 Elite 赛事。官方赛事表还显示他在 Bounty S2 决赛拿到 MVP，北京夺冠时 Rating 1.33，EPL S24 1.22，说明这些高峰并非只来自低级别赛程。",
+          "限制来自强队和深轮次的输出：对世界前五 Rating 1.02、对前十 1.08；大场 1.05、场馆 1.04、Elite 对局 1.05，均是榜单较低水平。官方认为整体后程下滑和缺少更高的单站峰值，使他的五次获奖不足以进入前十。"
+        ],
+        "compare": [
+          "群星把 Spinx 预测在第 13，官方给出第 12，高出一位。双方都抓住 Bounty S2 决赛 1.55 的首枚 MVP、北京决赛 1.35 的夺冠表现，以及 Kraków、Porto、EPL S24 的 EVP；群星原评语也指出他全年五次获奖。",
+          "群星的限制判断与官方基本一致：原评语强调两次 Elite 决赛 Rating 低于 1.00、两届 Major 未进八强，并以 75 张淘汰赛地图评估深轮次。官方没有复述群星的淘汰赛样本，而是给出对前五 1.02、对前十 1.08，以及大场/场馆/Elite 对局 1.05/1.04/1.05，解释为何奖项数量仍未带来更高名次。",
+          "群星原预测第 12 是 HeavyGod，最终官方将 HeavyGod 排在第 14；官方这篇 Spinx 文章只解释 Spinx 的五次获奖、强队数据和深轮次限制，没有把两人作直接比较，因此不把官方判断扩展为二人的对位结论。"
+        ],
+        "focus": "BLAST Bounty S2 首枚 MVP 加四枚高等级 EVP，托住了他的第五次上榜；强队与深轮次数据偏弱限制了上限。",
+        "context": "HLTV 官方给出对前五/前十 Rating 1.02/1.08，以及大场、场馆、Elite 对局 1.05/1.04/1.05；群星按 75 张淘汰赛地图作估算，统计范围不同。"
+      }
     }
   ]
 }
